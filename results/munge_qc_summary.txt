@@ -1,0 +1,48 @@
+=== C3_BRONCHUS_LUNG_WIDE ===
+alt:	Allele 1, interpreted as ref allele for signed sumstat.
+af_alt:	Allele frequency
+Read 21325087 SNPs from --sumstats file.
+Removed 893442 SNPs with missing values.
+Removed 0 SNPs with INFO <= 0.9.
+Removed 11144485 SNPs with MAF <= 0.01.
+Removed 0 SNPs with out-of-bounds p-values.
+Removed 1942216 variants that were not SNPs or were strand-ambiguous.
+Removed 4907 SNPs with duplicated rs numbers (7340037 SNPs remain).
+Writing summary statistics for 7340037 SNPs (7340037 with nonmissing beta) to munged/C3_BRONCHUS_LUNG_WIDE.sumstats.gz.
+Mean chi^2 = 1.162
+=== C3_LUNG_NONSMALL_WIDE ===
+alt:	Allele 1, interpreted as ref allele for signed sumstat.
+af_alt:	Allele frequency
+Read 21325006 SNPs from --sumstats file.
+Removed 893437 SNPs with missing values.
+Removed 0 SNPs with INFO <= 0.9.
+Removed 11144568 SNPs with MAF <= 0.01.
+Removed 0 SNPs with out-of-bounds p-values.
+Removed 1942193 variants that were not SNPs or were strand-ambiguous.
+Removed 4907 SNPs with duplicated rs numbers (7339901 SNPs remain).
+Writing summary statistics for 7339901 SNPs (7339901 with nonmissing beta) to munged/C3_LUNG_NONSMALL_WIDE.sumstats.gz.
+Mean chi^2 = 1.122
+=== J10_COPD ===
+alt:	Allele 1, interpreted as ref allele for signed sumstat.
+af_alt:	Allele frequency
+Read 21326060 SNPs from --sumstats file.
+Removed 893536 SNPs with missing values.
+Removed 0 SNPs with INFO <= 0.9.
+Removed 11144483 SNPs with MAF <= 0.01.
+Removed 0 SNPs with out-of-bounds p-values.
+Removed 1942382 variants that were not SNPs or were strand-ambiguous.
+Removed 4908 SNPs with duplicated rs numbers (7340751 SNPs remain).
+Writing summary statistics for 7340751 SNPs (7340751 with nonmissing beta) to munged/J10_COPD.sumstats.gz.
+Mean chi^2 = 1.416
+=== SMOKING_DEPEND ===
+alt:	Allele 1, interpreted as ref allele for signed sumstat.
+af_alt:	Allele frequency
+Read 21327006 SNPs from --sumstats file.
+Removed 893605 SNPs with missing values.
+Removed 0 SNPs with INFO <= 0.9.
+Removed 11145664 SNPs with MAF <= 0.01.
+Removed 0 SNPs with out-of-bounds p-values.
+Removed 1942384 variants that were not SNPs or were strand-ambiguous.
+Removed 4909 SNPs with duplicated rs numbers (7340444 SNPs remain).
+Writing summary statistics for 7340444 SNPs (7340444 with nonmissing beta) to munged/SMOKING_DEPEND.sumstats.gz.
+Mean chi^2 = 1.082
