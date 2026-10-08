@@ -1,0 +1,9 @@
+data/
+munged/
+ref/
+tools/
+logs/*.log
+*.sumstats.gz
+*.vcf.gz
+__pycache__/
+.DS_Store
