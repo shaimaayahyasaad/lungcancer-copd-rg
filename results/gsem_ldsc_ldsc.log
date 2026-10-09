@@ -1,0 +1,123 @@
+Multivariate ld-score regression of 4 traits (munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz munged/J10_COPD.harm.sumstats.gz munged/GSCAN_SmkInit.harm.sumstats.gz munged/GSCAN_CigDay.harm.sumstats.gz) began at: 2026-10-09 21:27:49.470664
+Reading in LD scores
+Read in summary statistics [1/4] from: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz
+Out of 1066399 SNPs, 1066399 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 382.463; 1066399 remain
+Read in summary statistics [2/4] from: munged/J10_COPD.harm.sumstats.gz
+Out of 1066399 SNPs, 1066399 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 431.452; 1066399 remain
+Read in summary statistics [3/4] from: munged/GSCAN_SmkInit.harm.sumstats.gz
+Out of 1066399 SNPs, 1066399 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 805.431; 1066399 remain
+Read in summary statistics [4/4] from: munged/GSCAN_CigDay.harm.sumstats.gz
+Out of 1066399 SNPs, 1066399 remain after merging with LD-score files
+Removing 58 SNPs with Chi^2 > 326.497; 1066341 remain
+          
+Estimating heritability [1/10] for: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz
+Heritability Results for trait: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1741
+Lambda GC: 1.1522
+Intercept: 1.0776 (0.0094)
+Ratio: 0.4459 (0.0541)
+Total Observed Scale h2: 0.0116 (0.0023)
+h2 Z: 5.09
+     
+Calculating genetic covariance [2/10] for traits: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/J10_COPD.harm.sumstats.gz
+1066399 SNPs remain after merging munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/J10_COPD.harm.sumstats.gz summary statistics
+Results for genetic covariance between: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/J10_COPD.harm.sumstats.gz
+Mean Z*Z: 0.3238
+Cross trait Intercept: 0.2085 (0.0074)
+Total Observed Scale Genetic Covariance (g_cov): 0.013 (0.0022)
+g_cov Z: 5.93
+g_cov P-value: 3.0091e-09
+     
+Calculating genetic covariance [3/10] for traits: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/GSCAN_SmkInit.harm.sumstats.gz
+1066399 SNPs remain after merging munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/GSCAN_SmkInit.harm.sumstats.gz summary statistics
+Results for genetic covariance between: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/GSCAN_SmkInit.harm.sumstats.gz
+Mean Z*Z: 0.1826
+Cross trait Intercept: 0.014 (0.0079)
+Total Observed Scale Genetic Covariance (g_cov): 0.0148 (0.0012)
+g_cov Z: 12.5
+g_cov P-value: 4.236e-36
+     
+Calculating genetic covariance [4/10] for traits: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz
+1066341 SNPs remain after merging munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz summary statistics
+Results for genetic covariance between: munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz
+Mean Z*Z: 0.1146
+Cross trait Intercept: 0.0211 (0.0069)
+Total Observed Scale Genetic Covariance (g_cov): 0.0123 (0.0016)
+g_cov Z: 7.76
+g_cov P-value: 8.733e-15
+          
+Estimating heritability [5/10] for: munged/J10_COPD.harm.sumstats.gz
+Heritability Results for trait: munged/J10_COPD.harm.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.4662
+Lambda GC: 1.3928
+Intercept: 1.1396 (0.011)
+Ratio: 0.2995 (0.0235)
+Total Observed Scale h2: 0.0363 (0.003)
+h2 Z: 12
+     
+Calculating genetic covariance [6/10] for traits: munged/J10_COPD.harm.sumstats.gz and munged/GSCAN_SmkInit.harm.sumstats.gz
+1066399 SNPs remain after merging munged/J10_COPD.harm.sumstats.gz and munged/GSCAN_SmkInit.harm.sumstats.gz summary statistics
+Results for genetic covariance between: munged/J10_COPD.harm.sumstats.gz and munged/GSCAN_SmkInit.harm.sumstats.gz
+Mean Z*Z: 0.3751
+Cross trait Intercept: 0.0236 (0.0088)
+Total Observed Scale Genetic Covariance (g_cov): 0.0295 (0.0015)
+g_cov Z: 19.2
+g_cov P-value: 3.4218e-82
+     
+Calculating genetic covariance [7/10] for traits: munged/J10_COPD.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz
+1066341 SNPs remain after merging munged/J10_COPD.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz summary statistics
+Results for genetic covariance between: munged/J10_COPD.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz
+Mean Z*Z: 0.2294
+Cross trait Intercept: 0.0296 (0.008)
+Total Observed Scale Genetic Covariance (g_cov): 0.026 (0.002)
+g_cov Z: 12.8
+g_cov P-value: 2.7592e-37
+          
+Estimating heritability [8/10] for: munged/GSCAN_SmkInit.harm.sumstats.gz
+Heritability Results for trait: munged/GSCAN_SmkInit.harm.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.4691
+Lambda GC: 2.0047
+Intercept: 1.1225 (0.0176)
+Ratio: 0.0834 (0.012)
+Total Observed Scale h2: 0.0829 (0.003)
+h2 Z: 27.8
+     
+Calculating genetic covariance [9/10] for traits: munged/GSCAN_SmkInit.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz
+1066341 SNPs remain after merging munged/GSCAN_SmkInit.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz summary statistics
+Results for genetic covariance between: munged/GSCAN_SmkInit.harm.sumstats.gz and munged/GSCAN_CigDay.harm.sumstats.gz
+Mean Z*Z: 0.2481
+Cross trait Intercept: 0.0299 (0.0091)
+Total Observed Scale Genetic Covariance (g_cov): 0.0211 (0.0018)
+g_cov Z: 11.6
+g_cov P-value: 4.2261e-31
+          
+Estimating heritability [10/10] for: munged/GSCAN_CigDay.harm.sumstats.gz
+Heritability Results for trait: munged/GSCAN_CigDay.harm.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.5445
+Lambda GC: 1.4244
+Intercept: 1.0984 (0.0135)
+Ratio: 0.1808 (0.0248)
+Total Observed Scale h2: 0.0668 (0.0041)
+h2 Z: 16.3
+     
+      
+Genetic Correlation Results
+Genetic Correlation between LC and COPD: 0.6338 (0.1069)
+     
+Genetic Correlation between LC and SI: 0.4757 (0.0379)
+     
+Genetic Correlation between LC and CPD: 0.4418 (0.057)
+     
+Genetic Correlation between COPD and SI: 0.5369 (0.028)
+     
+Genetic Correlation between COPD and CPD: 0.5282 (0.0414)
+     
+Genetic Correlation between SI and CPD: 0.2834 (0.0244)
+     
+     
+LDSC finished running at 2026-10-09 21:28:45.625566
+Running LDSC for all files took 0 minutes and 56 seconds
+     

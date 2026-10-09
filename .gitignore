@@ -7,3 +7,4 @@ logs/*.log
 *.vcf.gz
 __pycache__/
 .DS_Store
+*.rds
