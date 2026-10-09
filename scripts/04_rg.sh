@@ -13,3 +13,5 @@ run() {
 run rg_lungca_vs_all "$M/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz,$M/J10_COPD.harm.sumstats.gz,$M/SMOKING_DEPEND.harm.sumstats.gz"
 run rg_nsclc_copd "$M/C3_LUNG_NONSMALL_WIDE.harm.sumstats.gz,$M/J10_COPD.harm.sumstats.gz"
 run rg_copd_smoking "$M/J10_COPD.harm.sumstats.gz,$M/SMOKING_DEPEND.harm.sumstats.gz"
+run rg_lungca_vs_gscan "$M/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz,$M/GSCAN_SmkInit.harm.sumstats.gz,$M/GSCAN_CigDay.harm.sumstats.gz"
+run rg_copd_vs_gscan "$M/J10_COPD.harm.sumstats.gz,$M/GSCAN_SmkInit.harm.sumstats.gz,$M/GSCAN_CigDay.harm.sumstats.gz"

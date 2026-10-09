@@ -12,21 +12,21 @@ Call:
 --ref-ld ref/UKBB.EUR.rsid \
 --w-ld ref/UKBB.EUR.rsid 
 
-Beginning analysis at Fri Oct  9 18:29:55 2026
+Beginning analysis at Fri Oct  9 19:32:57 2026
 Reading summary statistics from munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz ...
-Read summary statistics for 1071859 SNPs.
+Read summary statistics for 1066399 SNPs.
 Reading reference panel LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read reference panel LD Scores for 1094844 SNPs.
 Removing partitioned LD Scores with zero variance.
 Reading regression weight LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read regression weight LD Scores for 1094844 SNPs.
-After merging with reference panel LD, 1071859 SNPs remain.
-After merging with regression SNP LD, 1071859 SNPs remain.
+After merging with reference panel LD, 1066399 SNPs remain.
+After merging with regression SNP LD, 1066399 SNPs remain.
 Using two-step estimator with cutoff at 30.
 Total Observed scale h2: 0.0111 (0.0019)
 Lambda GC: 1.1523
-Mean Chi^2: 1.1742
-Intercept: 1.0816 (0.0089)
-Ratio: 0.4683 (0.0509)
-Analysis finished at Fri Oct  9 18:30:05 2026
+Mean Chi^2: 1.1741
+Intercept: 1.0813 (0.009)
+Ratio: 0.4669 (0.052)
+Analysis finished at Fri Oct  9 19:33:07 2026
 Total time elapsed: 9.94s

@@ -1,0 +1,92 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./ldsc.py \
+--out results/rg_lungca_vs_gscan \
+--rg munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz,munged/GSCAN_SmkInit.harm.sumstats.gz,munged/GSCAN_CigDay.harm.sumstats.gz \
+--ref-ld ref/UKBB.EUR.rsid \
+--w-ld ref/UKBB.EUR.rsid 
+
+Beginning analysis at Fri Oct  9 19:34:37 2026
+Reading summary statistics from munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz ...
+Read summary statistics for 1066399 SNPs.
+Reading reference panel LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
+Read reference panel LD Scores for 1094844 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
+Read regression weight LD Scores for 1094844 SNPs.
+After merging with reference panel LD, 1066399 SNPs remain.
+After merging with regression SNP LD, 1066399 SNPs remain.
+Computing rg for phenotype 2/3
+Reading summary statistics from munged/GSCAN_SmkInit.harm.sumstats.gz ...
+Read summary statistics for 1066399 SNPs.
+After merging with summary statistics, 1066399 SNPs remain.
+1066399 SNPs with valid alleles.
+
+Heritability of phenotype 1
+---------------------------
+Total Observed scale h2: 0.0116 (0.0023)
+Lambda GC: 1.1523
+Mean Chi^2: 1.1741
+Intercept: 1.0778 (0.0094)
+Ratio: 0.4471 (0.0538)
+
+Heritability of phenotype 2/3
+-----------------------------
+Total Observed scale h2: 0.0823 (0.003)
+Lambda GC: 2.0049
+Mean Chi^2: 2.4691
+Intercept: 1.1278 (0.0178)
+Ratio: 0.087 (0.0121)
+
+Genetic Covariance
+------------------
+Total Observed scale gencov: 0.015 (0.0012)
+Mean z1*z2: 0.1826
+Intercept: 0.0134 (0.0079)
+
+Genetic Correlation
+-------------------
+Genetic Correlation: 0.4839 (0.0592)
+Z-score: 8.1736
+P: 2.9942e-16
+
+Computing rg for phenotype 3/3
+Reading summary statistics from munged/GSCAN_CigDay.harm.sumstats.gz ...
+Read summary statistics for 1066399 SNPs.
+After merging with summary statistics, 1066399 SNPs remain.
+1066399 SNPs with valid alleles.
+
+Heritability of phenotype 3/3
+-----------------------------
+Total Observed scale h2: 0.0755 (0.0113)
+Lambda GC: 1.4245
+Mean Chi^2: 1.5869
+Intercept: 1.0789 (0.026)
+Ratio: 0.1345 (0.0443)
+
+Genetic Covariance
+------------------
+Total Observed scale gencov: 0.0161 (0.0046)
+Mean z1*z2: 0.1334
+Intercept: 0.0116 (0.0117)
+
+Genetic Correlation
+-------------------
+Genetic Correlation: 0.544 (0.0969)
+Z-score: 5.6165
+P: 1.9485e-08
+
+
+Summary of Genetic Correlation Results
+                                           p1                                    p2     rg     se      z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
+munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz munged/GSCAN_SmkInit.harm.sumstats.gz 0.4839 0.0592 8.1736 0.0000  0.0823     0.0030  1.1278     0.0178    0.0134       0.0079
+munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz  munged/GSCAN_CigDay.harm.sumstats.gz 0.5440 0.0969 5.6165 0.0000  0.0755     0.0113  1.0789     0.0260    0.0116       0.0117
+
+Analysis finished at Fri Oct  9 19:34:58 2026
+Total time elapsed: 21.11s

@@ -2,7 +2,7 @@
 """Keep SNPs in the LD reference whose allele pair is identical in all munged
 files. Removes multi-allelic rsIDs whose surviving row differs between traits."""
 import pandas as pd
-traits = ["C3_BRONCHUS_LUNG_WIDE", "C3_LUNG_NONSMALL_WIDE", "J10_COPD", "SMOKING_DEPEND"]
+traits = ["C3_BRONCHUS_LUNG_WIDE", "C3_LUNG_NONSMALL_WIDE", "J10_COPD", "SMOKING_DEPEND", "GSCAN_SmkInit", "GSCAN_CigDay"]
 ref = set(pd.read_csv("ref/UKBB.EUR.rsid.l2.ldscore.gz", sep=r"\s+", usecols=["SNP"]).SNP)
 dfs = {}
 for t in traits:

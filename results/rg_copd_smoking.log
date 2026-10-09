@@ -12,54 +12,54 @@ Call:
 --ref-ld ref/UKBB.EUR.rsid \
 --w-ld ref/UKBB.EUR.rsid 
 
-Beginning analysis at Fri Oct  9 18:31:18 2026
+Beginning analysis at Fri Oct  9 19:34:20 2026
 Reading summary statistics from munged/J10_COPD.harm.sumstats.gz ...
-Read summary statistics for 1071859 SNPs.
+Read summary statistics for 1066399 SNPs.
 Reading reference panel LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read reference panel LD Scores for 1094844 SNPs.
 Removing partitioned LD Scores with zero variance.
 Reading regression weight LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read regression weight LD Scores for 1094844 SNPs.
-After merging with reference panel LD, 1071859 SNPs remain.
-After merging with regression SNP LD, 1071859 SNPs remain.
+After merging with reference panel LD, 1066399 SNPs remain.
+After merging with regression SNP LD, 1066399 SNPs remain.
 Computing rg for phenotype 2/2
 Reading summary statistics from munged/SMOKING_DEPEND.harm.sumstats.gz ...
-Read summary statistics for 1071859 SNPs.
-After merging with summary statistics, 1071859 SNPs remain.
-1071859 SNPs with valid alleles.
+Read summary statistics for 1066399 SNPs.
+After merging with summary statistics, 1066399 SNPs remain.
+1066399 SNPs with valid alleles.
 
 Heritability of phenotype 1
 ---------------------------
-Total Observed scale h2: 0.0358 (0.0032)
+Total Observed scale h2: 0.0359 (0.0031)
 Lambda GC: 1.3929
-Mean Chi^2: 1.4658
-Intercept: 1.1427 (0.0114)
-Ratio: 0.3063 (0.0245)
+Mean Chi^2: 1.4662
+Intercept: 1.1416 (0.0112)
+Ratio: 0.3037 (0.0241)
 
 Heritability of phenotype 2/2
 -----------------------------
-Total Observed scale h2: 0.0054 (0.001)
+Total Observed scale h2: 0.0053 (0.0011)
 Lambda GC: 1.0895
-Mean Chi^2: 1.0907
-Intercept: 1.0346 (0.0082)
-Ratio: 0.3814 (0.091)
+Mean Chi^2: 1.0902
+Intercept: 1.0342 (0.0081)
+Ratio: 0.3791 (0.0903)
 
 Genetic Covariance
 ------------------
-Total Observed scale gencov: 0.0116 (0.0012)
-Mean z1*z2: 0.2808
-Intercept: 0.1665 (0.0064)
+Total Observed scale gencov: 0.0117 (0.0013)
+Mean z1*z2: 0.2809
+Intercept: 0.1658 (0.0067)
 
 Genetic Correlation
 -------------------
-Genetic Correlation: 0.8401 (0.0873)
-Z-score: 9.6255
-P: 6.2392e-22
+Genetic Correlation: 0.8449 (0.0899)
+Z-score: 9.3975
+P: 5.5857e-21
 
 
 Summary of Genetic Correlation Results
                               p1                                     p2     rg     se      z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
-munged/J10_COPD.harm.sumstats.gz munged/SMOKING_DEPEND.harm.sumstats.gz 0.8401 0.0873 9.6255 0.0000  0.0054     0.0010  1.0346     0.0082    0.1665       0.0064
+munged/J10_COPD.harm.sumstats.gz munged/SMOKING_DEPEND.harm.sumstats.gz 0.8449 0.0899 9.3975 0.0000  0.0053     0.0011  1.0342     0.0081    0.1658       0.0067
 
-Analysis finished at Fri Oct  9 18:31:33 2026
-Total time elapsed: 15.45s
+Analysis finished at Fri Oct  9 19:34:36 2026
+Total time elapsed: 15.43s

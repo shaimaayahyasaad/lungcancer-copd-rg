@@ -46,3 +46,9 @@ Removed 1942384 variants that were not SNPs or were strand-ambiguous.
 Removed 4909 SNPs with duplicated rs numbers (7340444 SNPs remain).
 Writing summary statistics for 7340444 SNPs (7340444 with nonmissing beta) to munged/SMOKING_DEPEND.sumstats.gz.
 Mean chi^2 = 1.082
+munged/GSCAN_CigDay.log:Read 13763312 SNPs from --sumstats file.
+munged/GSCAN_CigDay.log:Writing summary statistics for 6932783 SNPs (6932783 with nonmissing beta) to munged/GSCAN_CigDay.sumstats.gz.
+munged/GSCAN_CigDay.log:Mean chi^2 = 1.479
+munged/GSCAN_SmkInit.log:Read 13595219 SNPs from --sumstats file.
+munged/GSCAN_SmkInit.log:Writing summary statistics for 6964167 SNPs (6964167 with nonmissing beta) to munged/GSCAN_SmkInit.sumstats.gz.
+munged/GSCAN_SmkInit.log:Mean chi^2 = 2.162

@@ -12,54 +12,54 @@ Call:
 --ref-ld ref/UKBB.EUR.rsid \
 --w-ld ref/UKBB.EUR.rsid 
 
-Beginning analysis at Fri Oct  9 18:31:01 2026
+Beginning analysis at Fri Oct  9 19:34:03 2026
 Reading summary statistics from munged/C3_LUNG_NONSMALL_WIDE.harm.sumstats.gz ...
-Read summary statistics for 1071859 SNPs.
+Read summary statistics for 1066399 SNPs.
 Reading reference panel LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read reference panel LD Scores for 1094844 SNPs.
 Removing partitioned LD Scores with zero variance.
 Reading regression weight LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read regression weight LD Scores for 1094844 SNPs.
-After merging with reference panel LD, 1071859 SNPs remain.
-After merging with regression SNP LD, 1071859 SNPs remain.
+After merging with reference panel LD, 1066399 SNPs remain.
+After merging with regression SNP LD, 1066399 SNPs remain.
 Computing rg for phenotype 2/2
 Reading summary statistics from munged/J10_COPD.harm.sumstats.gz ...
-Read summary statistics for 1071859 SNPs.
-After merging with summary statistics, 1071859 SNPs remain.
-1071859 SNPs with valid alleles.
+Read summary statistics for 1066399 SNPs.
+After merging with summary statistics, 1066399 SNPs remain.
+1066399 SNPs with valid alleles.
 
 Heritability of phenotype 1
 ---------------------------
 Total Observed scale h2: 0.0082 (0.0019)
 Lambda GC: 1.1113
-Mean Chi^2: 1.13
-Intercept: 1.0619 (0.0088)
-Ratio: 0.4761 (0.068)
+Mean Chi^2: 1.1298
+Intercept: 1.0621 (0.0089)
+Ratio: 0.4783 (0.0688)
 
 Heritability of phenotype 2/2
 -----------------------------
-Total Observed scale h2: 0.0358 (0.0032)
+Total Observed scale h2: 0.0359 (0.0031)
 Lambda GC: 1.3929
-Mean Chi^2: 1.4658
-Intercept: 1.1427 (0.0114)
-Ratio: 0.3063 (0.0245)
+Mean Chi^2: 1.4662
+Intercept: 1.1416 (0.0112)
+Ratio: 0.3037 (0.0241)
 
 Genetic Covariance
 ------------------
-Total Observed scale gencov: 0.011 (0.0021)
-Mean z1*z2: 0.2672
-Intercept: 0.171 (0.0075)
+Total Observed scale gencov: 0.0111 (0.0021)
+Mean z1*z2: 0.2677
+Intercept: 0.1712 (0.0075)
 
 Genetic Correlation
 -------------------
-Genetic Correlation: 0.643 (0.0708)
-Z-score: 9.0853
-P: 1.0345e-19
+Genetic Correlation: 0.6455 (0.0702)
+Z-score: 9.1913
+P: 3.88e-20
 
 
 Summary of Genetic Correlation Results
                                            p1                               p2     rg     se      z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
-munged/C3_LUNG_NONSMALL_WIDE.harm.sumstats.gz munged/J10_COPD.harm.sumstats.gz 0.6430 0.0708 9.0853 0.0000  0.0358     0.0032  1.1427     0.0114    0.1710       0.0075
+munged/C3_LUNG_NONSMALL_WIDE.harm.sumstats.gz munged/J10_COPD.harm.sumstats.gz 0.6455 0.0702 9.1913 0.0000  0.0359     0.0031  1.1416     0.0112    0.1712       0.0075
 
-Analysis finished at Fri Oct  9 18:31:17 2026
-Total time elapsed: 15.48s
+Analysis finished at Fri Oct  9 19:34:19 2026
+Total time elapsed: 15.54s

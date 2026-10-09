@@ -12,81 +12,81 @@ Call:
 --ref-ld ref/UKBB.EUR.rsid \
 --w-ld ref/UKBB.EUR.rsid 
 
-Beginning analysis at Fri Oct  9 18:30:39 2026
+Beginning analysis at Fri Oct  9 19:33:41 2026
 Reading summary statistics from munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz ...
-Read summary statistics for 1071859 SNPs.
+Read summary statistics for 1066399 SNPs.
 Reading reference panel LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read reference panel LD Scores for 1094844 SNPs.
 Removing partitioned LD Scores with zero variance.
 Reading regression weight LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read regression weight LD Scores for 1094844 SNPs.
-After merging with reference panel LD, 1071859 SNPs remain.
-After merging with regression SNP LD, 1071859 SNPs remain.
+After merging with reference panel LD, 1066399 SNPs remain.
+After merging with regression SNP LD, 1066399 SNPs remain.
 Computing rg for phenotype 2/3
 Reading summary statistics from munged/J10_COPD.harm.sumstats.gz ...
-Read summary statistics for 1071859 SNPs.
-After merging with summary statistics, 1071859 SNPs remain.
-1071859 SNPs with valid alleles.
+Read summary statistics for 1066399 SNPs.
+After merging with summary statistics, 1066399 SNPs remain.
+1066399 SNPs with valid alleles.
 
 Heritability of phenotype 1
 ---------------------------
-Total Observed scale h2: 0.0116 (0.0022)
+Total Observed scale h2: 0.0116 (0.0023)
 Lambda GC: 1.1523
-Mean Chi^2: 1.1742
-Intercept: 1.0782 (0.009)
-Ratio: 0.4486 (0.0515)
+Mean Chi^2: 1.1741
+Intercept: 1.0778 (0.0094)
+Ratio: 0.4471 (0.0538)
 
 Heritability of phenotype 2/3
 -----------------------------
-Total Observed scale h2: 0.0358 (0.0032)
+Total Observed scale h2: 0.0359 (0.0031)
 Lambda GC: 1.3929
-Mean Chi^2: 1.4658
-Intercept: 1.1427 (0.0114)
-Ratio: 0.3063 (0.0245)
+Mean Chi^2: 1.4662
+Intercept: 1.1416 (0.0112)
+Ratio: 0.3037 (0.0241)
 
 Genetic Covariance
 ------------------
-Total Observed scale gencov: 0.013 (0.0023)
-Mean z1*z2: 0.3235
-Intercept: 0.2086 (0.0074)
+Total Observed scale gencov: 0.0131 (0.0022)
+Mean z1*z2: 0.3238
+Intercept: 0.2083 (0.0074)
 
 Genetic Correlation
 -------------------
-Genetic Correlation: 0.6392 (0.0594)
-Z-score: 10.7544
-P: 5.6501e-27
+Genetic Correlation: 0.6403 (0.0561)
+Z-score: 11.4146
+P: 3.5338e-30
 
 Computing rg for phenotype 3/3
 Reading summary statistics from munged/SMOKING_DEPEND.harm.sumstats.gz ...
-Read summary statistics for 1071859 SNPs.
-After merging with summary statistics, 1071859 SNPs remain.
-1071859 SNPs with valid alleles.
+Read summary statistics for 1066399 SNPs.
+After merging with summary statistics, 1066399 SNPs remain.
+1066399 SNPs with valid alleles.
 
 Heritability of phenotype 3/3
 -----------------------------
-Total Observed scale h2: 0.0054 (0.001)
+Total Observed scale h2: 0.0053 (0.0011)
 Lambda GC: 1.0895
-Mean Chi^2: 1.0907
-Intercept: 1.0346 (0.0082)
-Ratio: 0.3814 (0.091)
+Mean Chi^2: 1.0902
+Intercept: 1.0342 (0.0081)
+Ratio: 0.3791 (0.0903)
 
 Genetic Covariance
 ------------------
-Total Observed scale gencov: 0.0064 (0.0011)
-Mean z1*z2: 0.1173
-Intercept: 0.0567 (0.0061)
+Total Observed scale gencov: 0.0065 (0.0011)
+Mean z1*z2: 0.1174
+Intercept: 0.0566 (0.0065)
 
 Genetic Correlation
 -------------------
-Genetic Correlation: 0.8192 (0.1205)
-Z-score: 6.7988
-P: 1.0551e-11
+Genetic Correlation: 0.8221 (0.1232)
+Z-score: 6.6743
+P: 2.4849e-11
 
 
 Summary of Genetic Correlation Results
                                            p1                                     p2     rg     se       z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
-munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz       munged/J10_COPD.harm.sumstats.gz 0.6392 0.0594 10.7544 0.0000  0.0358     0.0032  1.1427     0.0114    0.2086       0.0074
-munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz munged/SMOKING_DEPEND.harm.sumstats.gz 0.8192 0.1205  6.7988 0.0000  0.0054     0.0010  1.0346     0.0082    0.0567       0.0061
+munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz       munged/J10_COPD.harm.sumstats.gz 0.6403 0.0561 11.4146 0.0000  0.0359     0.0031  1.1416     0.0112    0.2083       0.0074
+munged/C3_BRONCHUS_LUNG_WIDE.harm.sumstats.gz munged/SMOKING_DEPEND.harm.sumstats.gz 0.8221 0.1232  6.6743 0.0000  0.0053     0.0011  1.0342     0.0081    0.0566       0.0065
 
-Analysis finished at Fri Oct  9 18:31:00 2026
-Total time elapsed: 20.81s
+Analysis finished at Fri Oct  9 19:34:02 2026
+Total time elapsed: 21.12s
