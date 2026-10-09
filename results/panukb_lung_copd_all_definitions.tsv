@@ -1,0 +1,35 @@
+trait_type	phenocode	description	n_cases_AFR	n_controls_AFR	n_cases_EUR	num_pops_pass_qc
+categorical	6152	Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor	4236.0	2263.0	285088.0	2
+categorical	6152	Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor	1721.0	4778.0	96547.0	0
+categorical	6152	Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor	782.0	5717.0	48560.0	2
+phecode	496	Chronic airway obstruction	112.0	5999.0	14310.0	0
+phecode	496.2	Chronic bronchitis	77.0	5999.0	11764.0	2
+phecode	496.21	Obstructive chronic bronchitis	74.0	5999.0	11537.0	2
+icd10	J44	J44 Other chronic obstructive pulmonary disease	74.0	6562.0	11536.0	2
+categorical	6152	Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor	125.0	6374.0	8632.0	0
+categorical	6152	Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor			7151.0	0
+continuous	3992	Age emphysema/chronic bronchitis diagnosed			5792.0	0
+categorical	6152	Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor	57.0	6442.0	3493.0	0
+phecode	165.1	Cancer of bronchus; lung			3337.0	0
+phecode	514	Abnormal findings examination of lungs			3331.0	0
+icd10	C34	C34 Malignant neoplasm of bronchus and lung			3048.0	0
+phecode	508	Pulmonary collapse; interstitial and compensatory emphysema			3027.0	0
+phecode	496.3	Bronchiectasis			2682.0	0
+phecode	496.1	Emphysema			2425.0	0
+icd10	J43	J43 Emphysema			2421.0	0
+categorical	22130	Doctor diagnosed COPD (chronic obstructive pulmonary disease)			1581.0	0
+phecode	510	Other diseases of lung			1505.0	0
+categorical	22129	Doctor diagnosed chronic bronchitis			1211.0	0
+categorical	22170	Recent medication for COPD (Chronic Obstructive Pulmonary Disease)			1151.0	0
+categorical	22134	Doctor diagnosed bronchiectasis			953.0	0
+phecode	497	Bronchitis			797.0	0
+phecode	480.5	Bronchopneumonia and lung abscess			589.0	0
+phecode	500	Lung disease due to external agents			570.0	0
+categorical	22174	Recent medication for bronchiectasis			483.0	0
+categorical	22128	Doctor diagnosed emphysema			328.0	0
+phecode	483	Acute bronchitis and bronchiolitis			269.0	0
+categorical	22169	Recent medication for chronic bronchitis			241.0	0
+icd10	J20	J20 Acute bronchitis			208.0	0
+categorical	22140	Doctor diagnosed lung cancer (not mesothelioma)			141.0	0
+phecode	958.2	Traumatic and surgical subcutaneous emphysema			108.0	0
+icd10	J85	J85 Abscess of lung and mediastinum			105.0	0
