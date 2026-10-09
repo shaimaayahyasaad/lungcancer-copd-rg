@@ -8,25 +8,25 @@
 Call: 
 ./ldsc.py \
 --out results/h2_SMOKING_DEPEND \
---h2 munged/SMOKING_DEPEND.sumstats.gz \
+--h2 munged/SMOKING_DEPEND.harm.sumstats.gz \
 --ref-ld ref/UKBB.EUR.rsid \
 --w-ld ref/UKBB.EUR.rsid 
 
-Beginning analysis at Fri Oct  9 17:49:03 2026
-Reading summary statistics from munged/SMOKING_DEPEND.sumstats.gz ...
-Read summary statistics for 7340444 SNPs.
+Beginning analysis at Fri Oct  9 18:30:28 2026
+Reading summary statistics from munged/SMOKING_DEPEND.harm.sumstats.gz ...
+Read summary statistics for 1071859 SNPs.
 Reading reference panel LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read reference panel LD Scores for 1094844 SNPs.
 Removing partitioned LD Scores with zero variance.
 Reading regression weight LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
 Read regression weight LD Scores for 1094844 SNPs.
-After merging with reference panel LD, 1071992 SNPs remain.
-After merging with regression SNP LD, 1071992 SNPs remain.
+After merging with reference panel LD, 1071859 SNPs remain.
+After merging with regression SNP LD, 1071859 SNPs remain.
 Using two-step estimator with cutoff at 30.
 Total Observed scale h2: 0.0053 (0.001)
 Lambda GC: 1.0895
 Mean Chi^2: 1.0907
 Intercept: 1.0349 (0.0082)
-Ratio: 0.3846 (0.0907)
-Analysis finished at Fri Oct  9 17:49:34 2026
-Total time elapsed: 31.14s
+Ratio: 0.3849 (0.091)
+Analysis finished at Fri Oct  9 18:30:38 2026
+Total time elapsed: 9.79s

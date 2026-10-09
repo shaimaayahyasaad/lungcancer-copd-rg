@@ -1,0 +1,65 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./ldsc.py \
+--out results/rg_nsclc_copd \
+--rg munged/C3_LUNG_NONSMALL_WIDE.harm.sumstats.gz,munged/J10_COPD.harm.sumstats.gz \
+--ref-ld ref/UKBB.EUR.rsid \
+--w-ld ref/UKBB.EUR.rsid 
+
+Beginning analysis at Fri Oct  9 18:31:01 2026
+Reading summary statistics from munged/C3_LUNG_NONSMALL_WIDE.harm.sumstats.gz ...
+Read summary statistics for 1071859 SNPs.
+Reading reference panel LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
+Read reference panel LD Scores for 1094844 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
+Read regression weight LD Scores for 1094844 SNPs.
+After merging with reference panel LD, 1071859 SNPs remain.
+After merging with regression SNP LD, 1071859 SNPs remain.
+Computing rg for phenotype 2/2
+Reading summary statistics from munged/J10_COPD.harm.sumstats.gz ...
+Read summary statistics for 1071859 SNPs.
+After merging with summary statistics, 1071859 SNPs remain.
+1071859 SNPs with valid alleles.
+
+Heritability of phenotype 1
+---------------------------
+Total Observed scale h2: 0.0082 (0.0019)
+Lambda GC: 1.1113
+Mean Chi^2: 1.13
+Intercept: 1.0619 (0.0088)
+Ratio: 0.4761 (0.068)
+
+Heritability of phenotype 2/2
+-----------------------------
+Total Observed scale h2: 0.0358 (0.0032)
+Lambda GC: 1.3929
+Mean Chi^2: 1.4658
+Intercept: 1.1427 (0.0114)
+Ratio: 0.3063 (0.0245)
+
+Genetic Covariance
+------------------
+Total Observed scale gencov: 0.011 (0.0021)
+Mean z1*z2: 0.2672
+Intercept: 0.171 (0.0075)
+
+Genetic Correlation
+-------------------
+Genetic Correlation: 0.643 (0.0708)
+Z-score: 9.0853
+P: 1.0345e-19
+
+
+Summary of Genetic Correlation Results
+                                           p1                               p2     rg     se      z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
+munged/C3_LUNG_NONSMALL_WIDE.harm.sumstats.gz munged/J10_COPD.harm.sumstats.gz 0.6430 0.0708 9.0853 0.0000  0.0358     0.0032  1.1427     0.0114    0.1710       0.0075
+
+Analysis finished at Fri Oct  9 18:31:17 2026
+Total time elapsed: 15.48s

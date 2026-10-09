@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 LD="--ref-ld ref/UKBB.EUR.rsid --w-ld ref/UKBB.EUR.rsid"
 for t in C3_BRONCHUS_LUNG_WIDE C3_LUNG_NONSMALL_WIDE J10_COPD SMOKING_DEPEND; do
   echo "=== $t ==="
-  python "$LDSC_DIR/ldsc.py" --h2 "munged/$t.sumstats.gz" $LD \
+  python "$LDSC_DIR/ldsc.py" --h2 "munged/$t.harm.sumstats.gz" $LD \
     --out "results/h2_$t" > /dev/null
   grep -E "SNPs remain|Total Observed|Lambda GC|Mean Chi|Intercept|Ratio" "results/h2_$t.log"
 done
