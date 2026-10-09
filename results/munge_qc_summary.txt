@@ -52,3 +52,9 @@ munged/GSCAN_CigDay.log:Mean chi^2 = 1.479
 munged/GSCAN_SmkInit.log:Read 13595219 SNPs from --sumstats file.
 munged/GSCAN_SmkInit.log:Writing summary statistics for 6964167 SNPs (6964167 with nonmissing beta) to munged/GSCAN_SmkInit.sumstats.gz.
 munged/GSCAN_SmkInit.log:Mean chi^2 = 2.162
+munged/GSCAN_CigDay.log:Read 13763312 SNPs from --sumstats file.
+munged/GSCAN_CigDay.log:Writing summary statistics for 6932783 SNPs (6932783 with nonmissing beta) to munged/GSCAN_CigDay.sumstats.gz.
+munged/GSCAN_CigDay.log:Mean chi^2 = 1.479
+munged/GSCAN_SmkInit.log:Read 13595219 SNPs from --sumstats file.
+munged/GSCAN_SmkInit.log:Writing summary statistics for 6964167 SNPs (6964167 with nonmissing beta) to munged/GSCAN_SmkInit.sumstats.gz.
+munged/GSCAN_SmkInit.log:Mean chi^2 = 2.162
