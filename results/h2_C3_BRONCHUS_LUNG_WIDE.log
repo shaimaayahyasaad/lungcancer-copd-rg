@@ -1,0 +1,32 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./ldsc.py \
+--out results/h2_C3_BRONCHUS_LUNG_WIDE \
+--h2 munged/C3_BRONCHUS_LUNG_WIDE.sumstats.gz \
+--ref-ld ref/UKBB.EUR.rsid \
+--w-ld ref/UKBB.EUR.rsid 
+
+Beginning analysis at Fri Oct  9 17:47:25 2026
+Reading summary statistics from munged/C3_BRONCHUS_LUNG_WIDE.sumstats.gz ...
+Read summary statistics for 7340037 SNPs.
+Reading reference panel LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
+Read reference panel LD Scores for 1094844 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from ref/UKBB.EUR.rsid ... (ldscore_fromlist)
+Read regression weight LD Scores for 1094844 SNPs.
+After merging with reference panel LD, 1071942 SNPs remain.
+After merging with regression SNP LD, 1071942 SNPs remain.
+Using two-step estimator with cutoff at 30.
+Total Observed scale h2: 0.0111 (0.0019)
+Lambda GC: 1.1523
+Mean Chi^2: 1.1742
+Intercept: 1.0816 (0.0089)
+Ratio: 0.4686 (0.051)
+Analysis finished at Fri Oct  9 17:47:55 2026
+Total time elapsed: 30.51s
