@@ -1,0 +1,5 @@
+CV error (K=2): 0.46946
+CV error (K=3): 0.46801
+CV error (K=4): 0.46785
+CV error (K=5): 0.46814
+CV error (K=6): 0.46851

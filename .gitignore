@@ -8,3 +8,14 @@ logs/*.log
 __pycache__/
 .DS_Store
 *.rds
+# large inputs and intermediate files (re-downloadable; see README)
+*.vcf.gz.csi
+*.vcf.gz.tmp
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+results/popgen/admixture/*.P
+*.tbi
