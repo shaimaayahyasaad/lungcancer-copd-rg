@@ -1,0 +1,590 @@
+step,item,metric,value,decimals
+2.1 data,C3_BRONCHUS_LUNG_WIDE,cases,10304.0,0
+2.1 data,C3_BRONCHUS_LUNG_WIDE,controls,372159.0,0
+2.1 data,C3_LUNG_NONSMALL_WIDE,cases,6868.0,0
+2.1 data,C3_LUNG_NONSMALL_WIDE,controls,372159.0,0
+2.1 data,J10_COPD,cases,25466.0,0
+2.1 data,J10_COPD,controls,405986.0,0
+2.1 data,SMOKING_DEPEND,cases,3508.0,0
+2.1 data,SMOKING_DEPEND,controls,494818.0,0
+2.2 munging,C3_BRONCHUS_LUNG_WIDE,read,21325087.0,0
+2.2 munging,C3_BRONCHUS_LUNG_WIDE,removed_missing,893442.0,0
+2.2 munging,C3_BRONCHUS_LUNG_WIDE,removed_maf,11144485.0,0
+2.2 munging,C3_BRONCHUS_LUNG_WIDE,removed_p,0.0,0
+2.2 munging,C3_BRONCHUS_LUNG_WIDE,removed_not_snp_or_ambiguous,1942216.0,0
+2.2 munging,C3_BRONCHUS_LUNG_WIDE,removed_duplicated,4907.0,0
+2.2 munging,C3_BRONCHUS_LUNG_WIDE,written,7340037.0,0
+2.2 munging,C3_BRONCHUS_LUNG_WIDE,mean_chisq,1.162,3
+2.2 munging,C3_LUNG_NONSMALL_WIDE,read,21325006.0,0
+2.2 munging,C3_LUNG_NONSMALL_WIDE,removed_missing,893437.0,0
+2.2 munging,C3_LUNG_NONSMALL_WIDE,removed_maf,11144568.0,0
+2.2 munging,C3_LUNG_NONSMALL_WIDE,removed_p,0.0,0
+2.2 munging,C3_LUNG_NONSMALL_WIDE,removed_not_snp_or_ambiguous,1942193.0,0
+2.2 munging,C3_LUNG_NONSMALL_WIDE,removed_duplicated,4907.0,0
+2.2 munging,C3_LUNG_NONSMALL_WIDE,written,7339901.0,0
+2.2 munging,C3_LUNG_NONSMALL_WIDE,mean_chisq,1.122,3
+2.2 munging,J10_COPD,read,21326060.0,0
+2.2 munging,J10_COPD,removed_missing,893536.0,0
+2.2 munging,J10_COPD,removed_maf,11144483.0,0
+2.2 munging,J10_COPD,removed_p,0.0,0
+2.2 munging,J10_COPD,removed_not_snp_or_ambiguous,1942382.0,0
+2.2 munging,J10_COPD,removed_duplicated,4908.0,0
+2.2 munging,J10_COPD,written,7340751.0,0
+2.2 munging,J10_COPD,mean_chisq,1.416,3
+2.2 munging,SMOKING_DEPEND,read,21327006.0,0
+2.2 munging,SMOKING_DEPEND,removed_missing,893605.0,0
+2.2 munging,SMOKING_DEPEND,removed_maf,11145664.0,0
+2.2 munging,SMOKING_DEPEND,removed_p,0.0,0
+2.2 munging,SMOKING_DEPEND,removed_not_snp_or_ambiguous,1942384.0,0
+2.2 munging,SMOKING_DEPEND,removed_duplicated,4909.0,0
+2.2 munging,SMOKING_DEPEND,written,7340444.0,0
+2.2 munging,SMOKING_DEPEND,mean_chisq,1.082,3
+2.2 munging,GSCAN_CigDay,read,13763312.0,0
+2.2 munging,GSCAN_CigDay,written,6932783.0,0
+2.2 munging,GSCAN_CigDay,mean_chisq,1.479,3
+2.2 munging,GSCAN_SmkInit,read,13595219.0,0
+2.2 munging,GSCAN_SmkInit,written,6964167.0,0
+2.2 munging,GSCAN_SmkInit,mean_chisq,2.162,3
+2.3 harmonisation,all six traits,snps_kept,1066399.0,0
+2.3 harmonisation,all six traits,snps_dropped,72.0,0
+2.3 harmonisation,C3_BRONCHUS_LUNG_WIDE,snps_after_merge_with_LD,1066399.0,0
+2.4 heritability,C3_BRONCHUS_LUNG_WIDE,h2,0.0111,4
+2.4 heritability,C3_BRONCHUS_LUNG_WIDE,h2_se,0.0019,4
+2.4 heritability,C3_BRONCHUS_LUNG_WIDE,intercept,1.0813,4
+2.4 heritability,C3_BRONCHUS_LUNG_WIDE,intercept_se,0.009,4
+2.4 heritability,C3_BRONCHUS_LUNG_WIDE,ratio,0.4669,4
+2.4 heritability,C3_BRONCHUS_LUNG_WIDE,ratio_se,0.052,4
+2.4 heritability,C3_BRONCHUS_LUNG_WIDE,lambda_gc,1.1523,4
+2.4 heritability,C3_BRONCHUS_LUNG_WIDE,mean_chisq,1.1741,4
+2.3 harmonisation,C3_LUNG_NONSMALL_WIDE,snps_after_merge_with_LD,1066399.0,0
+2.4 heritability,C3_LUNG_NONSMALL_WIDE,h2,0.0079,4
+2.4 heritability,C3_LUNG_NONSMALL_WIDE,h2_se,0.0016,4
+2.4 heritability,C3_LUNG_NONSMALL_WIDE,intercept,1.0643,4
+2.4 heritability,C3_LUNG_NONSMALL_WIDE,intercept_se,0.0086,4
+2.4 heritability,C3_LUNG_NONSMALL_WIDE,ratio,0.4953,4
+2.4 heritability,C3_LUNG_NONSMALL_WIDE,ratio_se,0.0665,4
+2.4 heritability,C3_LUNG_NONSMALL_WIDE,lambda_gc,1.1113,4
+2.4 heritability,C3_LUNG_NONSMALL_WIDE,mean_chisq,1.1298,4
+2.3 harmonisation,J10_COPD,snps_after_merge_with_LD,1066399.0,0
+2.4 heritability,J10_COPD,h2,0.0348,4
+2.4 heritability,J10_COPD,h2_se,0.0026,4
+2.4 heritability,J10_COPD,intercept,1.1493,4
+2.4 heritability,J10_COPD,intercept_se,0.012,4
+2.4 heritability,J10_COPD,ratio,0.3202,4
+2.4 heritability,J10_COPD,ratio_se,0.0258,4
+2.4 heritability,J10_COPD,lambda_gc,1.3929,4
+2.4 heritability,J10_COPD,mean_chisq,1.4662,4
+2.3 harmonisation,SMOKING_DEPEND,snps_after_merge_with_LD,1066399.0,0
+2.4 heritability,SMOKING_DEPEND,h2,0.0053,4
+2.4 heritability,SMOKING_DEPEND,h2_se,0.0011,4
+2.4 heritability,SMOKING_DEPEND,intercept,1.0345,4
+2.4 heritability,SMOKING_DEPEND,intercept_se,0.0081,4
+2.4 heritability,SMOKING_DEPEND,ratio,0.3828,4
+2.4 heritability,SMOKING_DEPEND,ratio_se,0.09,4
+2.4 heritability,SMOKING_DEPEND,lambda_gc,1.0895,4
+2.4 heritability,SMOKING_DEPEND,mean_chisq,1.0902,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,rg,0.8449,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,se,0.0899,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,z,9.3975,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,h2_obs,0.0053,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,h2_obs_se,0.0011,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,h2_int,1.0342,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,h2_int_se,0.0081,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,gcov_int,0.1658,4
+2.5 genetic correlation,J10_COPD ~ SMOKING_DEPEND,gcov_int_se,0.0067,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,rg,0.5406,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,se,0.0315,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,z,17.1727,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,h2_obs,0.0823,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,h2_obs_se,0.003,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,h2_int,1.1278,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,h2_int_se,0.0178,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,gcov_int,0.0244,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_SmkInit,gcov_int_se,0.0088,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,rg,0.5759,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,se,0.0459,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,z,12.5475,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,h2_obs,0.0755,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,h2_obs_se,0.0113,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,h2_int,1.0789,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,h2_int_se,0.026,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,gcov_int,0.0192,4
+2.5 genetic correlation,J10_COPD ~ GSCAN_CigDay,gcov_int_se,0.0132,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,rg,0.6403,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,se,0.0561,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,z,11.4146,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,h2_obs,0.0359,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,h2_obs_se,0.0031,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,h2_int,1.1416,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,h2_int_se,0.0112,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,gcov_int,0.2083,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ J10_COPD,gcov_int_se,0.0074,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,rg,0.8221,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,se,0.1232,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,z,6.6743,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,h2_obs,0.0053,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,h2_obs_se,0.0011,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,h2_int,1.0342,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,h2_int_se,0.0081,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,gcov_int,0.0566,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ SMOKING_DEPEND,gcov_int_se,0.0065,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,rg,0.4839,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,se,0.0592,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,z,8.1736,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,h2_obs,0.0823,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,h2_obs_se,0.003,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,h2_int,1.1278,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,h2_int_se,0.0178,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,gcov_int,0.0134,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_SmkInit,gcov_int_se,0.0079,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,rg,0.544,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,se,0.0969,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,z,5.6165,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,h2_obs,0.0755,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,h2_obs_se,0.0113,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,h2_int,1.0789,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,h2_int_se,0.026,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,gcov_int,0.0116,4
+2.5 genetic correlation,C3_BRONCHUS_LUNG_WIDE ~ GSCAN_CigDay,gcov_int_se,0.0117,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,rg,0.6455,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,se,0.0702,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,z,9.1913,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,h2_obs,0.0359,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,h2_obs_se,0.0031,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,h2_int,1.1416,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,h2_int_se,0.0112,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,gcov_int,0.1712,4
+2.5 genetic correlation,C3_LUNG_NONSMALL_WIDE ~ J10_COPD,gcov_int_se,0.0075,4
+2.6 Genomic SEM,COPD ~ CPD,ldsc_rg,0.5282,4
+2.6 Genomic SEM,COPD ~ CPD,ldsc_rg_se,0.0414,4
+2.6 Genomic SEM,COPD ~ SI,ldsc_rg,0.5369,4
+2.6 Genomic SEM,COPD ~ SI,ldsc_rg_se,0.028,4
+2.6 Genomic SEM,LC ~ COPD,ldsc_rg,0.6338,4
+2.6 Genomic SEM,LC ~ COPD,ldsc_rg_se,0.1069,4
+2.6 Genomic SEM,LC ~ CPD,ldsc_rg,0.4418,4
+2.6 Genomic SEM,LC ~ CPD,ldsc_rg_se,0.057,4
+2.6 Genomic SEM,LC ~ SI,ldsc_rg,0.4757,4
+2.6 Genomic SEM,LC ~ SI,ldsc_rg_se,0.0379,4
+2.6 Genomic SEM,SI ~ CPD,ldsc_rg,0.2834,4
+2.6 Genomic SEM,SI ~ CPD,ldsc_rg_se,0.0244,4
+2.6 Genomic SEM,model smoking_initiation: LC ~~ COPD,STD_Genotype,0.378409886429342,-1
+2.6 Genomic SEM,model smoking_initiation: LC ~~ COPD,STD_Genotype_SE,0.109361190948318,-1
+2.6 Genomic SEM,model smoking_initiation: LC ~~ COPD,p_value,0.000539805890148818,-1
+2.6 Genomic SEM,model cigs_per_day: LC ~~ COPD,STD_Genotype,0.400450264510927,-1
+2.6 Genomic SEM,model cigs_per_day: LC ~~ COPD,STD_Genotype_SE,0.0987764553050987,-1
+2.6 Genomic SEM,model cigs_per_day: LC ~~ COPD,p_value,5.03262990542119e-05,-1
+2.6 Genomic SEM,model both: LC ~~ COPD,STD_Genotype,0.252872016381601,-1
+2.6 Genomic SEM,model both: LC ~~ COPD,STD_Genotype_SE,0.10023332654042,-1
+2.6 Genomic SEM,model both: LC ~~ COPD,p_value,0.0116413435309114,-1
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_AFR,4236.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_controls_AFR,2263.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_EUR,285088.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",num_pops_pass_qc,2.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_AFR,1721.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_controls_AFR,4778.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_EUR,96547.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_AFR,782.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_controls_AFR,5717.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_EUR,48560.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",num_pops_pass_qc,2.0,0
+2.7 Pan-UKB,phecode 496 Chronic airway obstruction,n_cases_AFR,112.0,0
+2.7 Pan-UKB,phecode 496 Chronic airway obstruction,n_controls_AFR,5999.0,0
+2.7 Pan-UKB,phecode 496 Chronic airway obstruction,n_cases_EUR,14310.0,0
+2.7 Pan-UKB,phecode 496 Chronic airway obstruction,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 496.2 Chronic bronchitis,n_cases_AFR,77.0,0
+2.7 Pan-UKB,phecode 496.2 Chronic bronchitis,n_controls_AFR,5999.0,0
+2.7 Pan-UKB,phecode 496.2 Chronic bronchitis,n_cases_EUR,11764.0,0
+2.7 Pan-UKB,phecode 496.2 Chronic bronchitis,num_pops_pass_qc,2.0,0
+2.7 Pan-UKB,phecode 496.21 Obstructive chronic bronchitis,n_cases_AFR,74.0,0
+2.7 Pan-UKB,phecode 496.21 Obstructive chronic bronchitis,n_controls_AFR,5999.0,0
+2.7 Pan-UKB,phecode 496.21 Obstructive chronic bronchitis,n_cases_EUR,11537.0,0
+2.7 Pan-UKB,phecode 496.21 Obstructive chronic bronchitis,num_pops_pass_qc,2.0,0
+2.7 Pan-UKB,icd10 J44 J44 Other chronic obstructive pulmonary disease,n_cases_AFR,74.0,0
+2.7 Pan-UKB,icd10 J44 J44 Other chronic obstructive pulmonary disease,n_controls_AFR,6562.0,0
+2.7 Pan-UKB,icd10 J44 J44 Other chronic obstructive pulmonary disease,n_cases_EUR,11536.0,0
+2.7 Pan-UKB,icd10 J44 J44 Other chronic obstructive pulmonary disease,num_pops_pass_qc,2.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_AFR,125.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_controls_AFR,6374.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_EUR,8632.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_EUR,7151.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,continuous 3992 Age emphysema/chronic bronchitis diagnosed,n_cases_EUR,5792.0,0
+2.7 Pan-UKB,continuous 3992 Age emphysema/chronic bronchitis diagnosed,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_AFR,57.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_controls_AFR,6442.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",n_cases_EUR,3493.0,0
+2.7 Pan-UKB,"categorical 6152 Blood clot, DVT, bronchitis, emphysema, asthma, rhinitis, eczema, allergy diagnosed by doctor",num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 165.1 Cancer of bronchus; lung,n_cases_EUR,3337.0,0
+2.7 Pan-UKB,phecode 165.1 Cancer of bronchus; lung,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 514 Abnormal findings examination of lungs,n_cases_EUR,3331.0,0
+2.7 Pan-UKB,phecode 514 Abnormal findings examination of lungs,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,icd10 C34 C34 Malignant neoplasm of bronchus and lung,n_cases_EUR,3048.0,0
+2.7 Pan-UKB,icd10 C34 C34 Malignant neoplasm of bronchus and lung,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 508 Pulmonary collapse; interstitial and compensatory emphysema,n_cases_EUR,3027.0,0
+2.7 Pan-UKB,phecode 508 Pulmonary collapse; interstitial and compensatory emphysema,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 496.3 Bronchiectasis,n_cases_EUR,2682.0,0
+2.7 Pan-UKB,phecode 496.3 Bronchiectasis,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 496.1 Emphysema,n_cases_EUR,2425.0,0
+2.7 Pan-UKB,phecode 496.1 Emphysema,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,icd10 J43 J43 Emphysema,n_cases_EUR,2421.0,0
+2.7 Pan-UKB,icd10 J43 J43 Emphysema,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,categorical 22130 Doctor diagnosed COPD (chronic obstructive pulmonary disease),n_cases_EUR,1581.0,0
+2.7 Pan-UKB,categorical 22130 Doctor diagnosed COPD (chronic obstructive pulmonary disease),num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 510 Other diseases of lung,n_cases_EUR,1505.0,0
+2.7 Pan-UKB,phecode 510 Other diseases of lung,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,categorical 22129 Doctor diagnosed chronic bronchitis,n_cases_EUR,1211.0,0
+2.7 Pan-UKB,categorical 22129 Doctor diagnosed chronic bronchitis,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,categorical 22170 Recent medication for COPD (Chronic Obstructive Pulmonary Disease),n_cases_EUR,1151.0,0
+2.7 Pan-UKB,categorical 22170 Recent medication for COPD (Chronic Obstructive Pulmonary Disease),num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,categorical 22134 Doctor diagnosed bronchiectasis,n_cases_EUR,953.0,0
+2.7 Pan-UKB,categorical 22134 Doctor diagnosed bronchiectasis,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 497 Bronchitis,n_cases_EUR,797.0,0
+2.7 Pan-UKB,phecode 497 Bronchitis,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 480.5 Bronchopneumonia and lung abscess,n_cases_EUR,589.0,0
+2.7 Pan-UKB,phecode 480.5 Bronchopneumonia and lung abscess,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 500 Lung disease due to external agents,n_cases_EUR,570.0,0
+2.7 Pan-UKB,phecode 500 Lung disease due to external agents,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,categorical 22174 Recent medication for bronchiectasis,n_cases_EUR,483.0,0
+2.7 Pan-UKB,categorical 22174 Recent medication for bronchiectasis,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,categorical 22128 Doctor diagnosed emphysema,n_cases_EUR,328.0,0
+2.7 Pan-UKB,categorical 22128 Doctor diagnosed emphysema,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 483 Acute bronchitis and bronchiolitis,n_cases_EUR,269.0,0
+2.7 Pan-UKB,phecode 483 Acute bronchitis and bronchiolitis,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,categorical 22169 Recent medication for chronic bronchitis,n_cases_EUR,241.0,0
+2.7 Pan-UKB,categorical 22169 Recent medication for chronic bronchitis,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,icd10 J20 J20 Acute bronchitis,n_cases_EUR,208.0,0
+2.7 Pan-UKB,icd10 J20 J20 Acute bronchitis,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,categorical 22140 Doctor diagnosed lung cancer (not mesothelioma),n_cases_EUR,141.0,0
+2.7 Pan-UKB,categorical 22140 Doctor diagnosed lung cancer (not mesothelioma),num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,phecode 958.2 Traumatic and surgical subcutaneous emphysema,n_cases_EUR,108.0,0
+2.7 Pan-UKB,phecode 958.2 Traumatic and surgical subcutaneous emphysema,num_pops_pass_qc,0.0,0
+2.7 Pan-UKB,icd10 J85 J85 Abscess of lung and mediastinum,n_cases_EUR,105.0,0
+2.7 Pan-UKB,icd10 J85 J85 Abscess of lung and mediastinum,num_pops_pass_qc,0.0,0
+2.8 GWAS Catalog (live query),lung carcinoma,variants,156.0,0
+2.8 GWAS Catalog (live query),lung carcinoma,studies,24.0,0
+2.8 Part B (thesis variant list),risk-allele frequencies,not_in_1000G,14.0,0
+2.8 Part B (thesis variant list),risk-allele frequencies,allele_mismatch,5.0,0
+2.8 Part B (thesis variant list),risk-allele frequencies,analysed,137.0,0
+2.8 Part B (thesis variant list),risk-allele frequencies,absent_all_AFR,23.0,0
+2.8 Part B (thesis variant list),risk-allele frequencies,AFR_below_1pct,39.0,0
+2.8 Part B (thesis variant list),risk-allele frequencies,of_which_EUR_5pct,31.0,0
+2.8 Part B (thesis variant list),risk-allele frequencies,diff_above_0.20,28.0,0
+2.8 Part B per variant,rs55781567,EUR,0.3586,4
+2.8 Part B per variant,rs55781567,AFR,0.2664,4
+2.8 Part B per variant,rs16969968,EUR,0.3485,4
+2.8 Part B per variant,rs16969968,AFR,0.006,4
+2.8 Part B per variant,rs11639372,EUR,0.3939,4
+2.8 Part B per variant,rs11639372,AFR,0.1252,4
+2.8 Part B per variant,rs7726159,EUR,0.3367,4
+2.8 Part B per variant,rs7726159,AFR,0.168,4
+2.8 Part B per variant,rs11200014,EUR,0.4545,4
+2.8 Part B per variant,rs11200014,AFR,0.1769,4
+2.8 Part B per variant,rs4886591,EUR,0.436,4
+2.8 Part B per variant,rs4886591,AFR,0.165,4
+2.8 Part B per variant,rs380286,EUR,0.5741,4
+2.8 Part B per variant,rs380286,AFR,0.3847,4
+2.8 Part B per variant,rs12601991,EUR,0.3956,4
+2.8 Part B per variant,rs12601991,AFR,0.006,4
+2.8 Part B per variant,rs2736100,EUR,0.4916,4
+2.8 Part B per variant,rs2736100,AFR,0.4642,4
+2.8 Part B per variant,rs4488809,EUR,0.4798,4
+2.8 Part B per variant,rs4488809,AFR,0.2893,4
+2.8 Part B per variant,rs2853677,EUR,0.601,4
+2.8 Part B per variant,rs2853677,AFR,0.7495,4
+2.8 Part B per variant,rs11607355,EUR,0.5185,4
+2.8 Part B per variant,rs11607355,AFR,0.1759,4
+2.8 Part B per variant,rs11196063,EUR,0.0337,4
+2.8 Part B per variant,rs11196063,AFR,0.1352,4
+2.8 Part B per variant,rs8034191,EUR,0.3653,4
+2.8 Part B per variant,rs8034191,AFR,0.1332,4
+2.8 Part B per variant,rs2413932,EUR,0.7256,4
+2.8 Part B per variant,rs2413932,AFR,0.5805,4
+2.8 Part B per variant,rs11571833,EUR,0.0101,4
+2.8 Part B per variant,rs11571833,AFR,0.0,4
+2.8 Part B per variant,rs1885281,EUR,0.9377,4
+2.8 Part B per variant,rs1885281,AFR,0.7575,4
+2.8 Part B per variant,rs116822326,EUR,0.1465,4
+2.8 Part B per variant,rs116822326,AFR,0.1352,4
+2.8 Part B per variant,rs56113850,EUR,0.6044,4
+2.8 Part B per variant,rs56113850,AFR,0.3429,4
+2.8 Part B per variant,rs115870917,EUR,0.0825,4
+2.8 Part B per variant,rs115870917,AFR,0.002,4
+2.8 Part B per variant,rs116551911,EUR,0.0909,4
+2.8 Part B per variant,rs116551911,AFR,0.0239,4
+2.8 Part B per variant,rs147680653,EUR,0.0791,4
+2.8 Part B per variant,rs147680653,AFR,0.001,4
+2.8 Part B per variant,rs501942,EUR,0.0808,4
+2.8 Part B per variant,rs501942,AFR,0.0417,4
+2.8 Part B per variant,rs142618987,EUR,0.0909,4
+2.8 Part B per variant,rs142618987,AFR,0.0089,4
+2.8 Part B per variant,rs74942078,EUR,0.1111,4
+2.8 Part B per variant,rs74942078,AFR,0.0497,4
+2.8 Part B per variant,rs3131378,EUR,0.0808,4
+2.8 Part B per variant,rs3131378,AFR,0.0497,4
+2.8 Part B per variant,rs114601353,EUR,0.0875,4
+2.8 Part B per variant,rs114601353,AFR,0.0328,4
+2.8 Part B per variant,rs116295105,EUR,0.0926,4
+2.8 Part B per variant,rs116295105,AFR,0.0,4
+2.8 Part B per variant,rs116480994,EUR,0.0842,4
+2.8 Part B per variant,rs116480994,AFR,0.0,4
+2.8 Part B per variant,rs7086803,EUR,0.0303,4
+2.8 Part B per variant,rs7086803,AFR,0.6481,4
+2.8 Part B per variant,rs116418332,EUR,0.0859,4
+2.8 Part B per variant,rs116418332,AFR,0.0129,4
+2.8 Part B per variant,rs115613607,EUR,0.0875,4
+2.8 Part B per variant,rs115613607,AFR,0.0,4
+2.8 Part B per variant,rs115666025,EUR,0.0892,4
+2.8 Part B per variant,rs115666025,AFR,0.006,4
+2.8 Part B per variant,rs421629,EUR,0.5741,4
+2.8 Part B per variant,rs421629,AFR,0.2545,4
+2.8 Part B per variant,rs17486278,EUR,0.3468,4
+2.8 Part B per variant,rs17486278,AFR,0.2992,4
+2.8 Part B per variant,rs116718137,EUR,0.096,4
+2.8 Part B per variant,rs116718137,AFR,0.0278,4
+2.8 Part B per variant,rs3094222,EUR,0.0976,4
+2.8 Part B per variant,rs3094222,AFR,0.0855,4
+2.8 Part B per variant,rs2285947,EUR,0.4832,4
+2.8 Part B per variant,rs2285947,AFR,0.4503,4
+2.8 Part B per variant,rs11928222,EUR,0.1178,4
+2.8 Part B per variant,rs11928222,AFR,0.2674,4
+2.8 Part B per variant,rs2233956,EUR,0.1785,4
+2.8 Part B per variant,rs2233956,AFR,0.0159,4
+2.8 Part B per variant,rs2736098,EUR,0.2525,4
+2.8 Part B per variant,rs2736098,AFR,0.0656,4
+2.8 Part B per variant,rs73110464,EUR,0.1246,4
+2.8 Part B per variant,rs73110464,AFR,0.161,4
+2.8 Part B per variant,rs2596500,EUR,0.096,4
+2.8 Part B per variant,rs2596500,AFR,0.0308,4
+2.8 Part B per variant,rs114002231,EUR,0.1061,4
+2.8 Part B per variant,rs114002231,AFR,0.0378,4
+2.8 Part B per variant,rs7931342,EUR,0.5236,4
+2.8 Part B per variant,rs7931342,AFR,0.8519,4
+2.8 Part B per variant,rs11878604,EUR,0.0724,4
+2.8 Part B per variant,rs11878604,AFR,0.2535,4
+2.8 Part B per variant,rs115729734,EUR,0.165,4
+2.8 Part B per variant,rs115729734,AFR,0.0984,4
+2.8 Part B per variant,rs138488080,EUR,0.1397,4
+2.8 Part B per variant,rs138488080,AFR,0.0268,4
+2.8 Part B per variant,rs8040868,EUR,0.4074,4
+2.8 Part B per variant,rs8040868,AFR,0.3559,4
+2.8 Part B per variant,rs7741164,EUR,0.0168,4
+2.8 Part B per variant,rs7741164,AFR,0.0924,4
+2.8 Part B per variant,rs115707823,EUR,0.1094,4
+2.8 Part B per variant,rs115707823,AFR,0.1312,4
+2.8 Part B per variant,rs9275164,EUR,0.2626,4
+2.8 Part B per variant,rs9275164,AFR,0.2207,4
+2.8 Part B per variant,rs2494938,EUR,0.5421,4
+2.8 Part B per variant,rs2494938,AFR,0.5547,4
+2.8 Part B per variant,rs116260619,EUR,0.0909,4
+2.8 Part B per variant,rs116260619,AFR,0.0159,4
+2.8 Part B per variant,rs139244745,EUR,0.0825,4
+2.8 Part B per variant,rs139244745,AFR,0.0447,4
+2.8 Part B per variant,rs116461399,EUR,0.0926,4
+2.8 Part B per variant,rs116461399,AFR,0.0815,4
+2.8 Part B per variant,rs34661125,EUR,0.0791,4
+2.8 Part B per variant,rs34661125,AFR,0.0497,4
+2.8 Part B per variant,rs753955,EUR,0.6599,4
+2.8 Part B per variant,rs753955,AFR,0.1233,4
+2.8 Part B per variant,rs148696809,EUR,0.0791,4
+2.8 Part B per variant,rs148696809,AFR,0.003,4
+2.8 Part B per variant,rs12203592,EUR,0.1431,4
+2.8 Part B per variant,rs12203592,AFR,0.0,4
+2.8 Part B per variant,rs115819854,EUR,0.1111,4
+2.8 Part B per variant,rs115819854,AFR,0.0507,4
+2.8 Part B per variant,rs1862626,EUR,0.6936,4
+2.8 Part B per variant,rs1862626,AFR,0.6551,4
+2.8 Part B per variant,rs28408315,EUR,0.729,4
+2.8 Part B per variant,rs28408315,AFR,0.8191,4
+2.8 Part B per variant,rs116826541,EUR,0.0791,4
+2.8 Part B per variant,rs116826541,AFR,0.001,4
+2.8 Part B per variant,rs7953330,EUR,0.7037,4
+2.8 Part B per variant,rs7953330,AFR,0.8091,4
+2.8 Part B per variant,rs13201681,EUR,0.0808,4
+2.8 Part B per variant,rs13201681,AFR,0.0,4
+2.8 Part B per variant,rs114828403,EUR,0.0808,4
+2.8 Part B per variant,rs114828403,AFR,0.0,4
+2.8 Part B per variant,rs4946256,EUR,0.4882,4
+2.8 Part B per variant,rs4946256,AFR,0.9254,4
+2.8 Part B per variant,rs149866169,EUR,0.0875,4
+2.8 Part B per variant,rs149866169,AFR,0.169,4
+2.8 Part B per variant,rs17879961,EUR,1.0,4
+2.8 Part B per variant,rs17879961,AFR,1.0,4
+2.8 Part B per variant,rs71658797,EUR,0.0859,4
+2.8 Part B per variant,rs71658797,AFR,0.0,4
+2.8 Part B per variant,rs35952432,EUR,0.0791,4
+2.8 Part B per variant,rs35952432,AFR,0.0,4
+2.8 Part B per variant,rs115100928,EUR,0.0875,4
+2.8 Part B per variant,rs115100928,AFR,0.0,4
+2.8 Part B per variant,rs72845278,EUR,0.4411,4
+2.8 Part B per variant,rs72845278,AFR,0.1342,4
+2.8 Part B per variant,rs3999544,EUR,0.4596,4
+2.8 Part B per variant,rs3999544,AFR,0.0507,4
+2.8 Part B per variant,rs35139818,EUR,0.0875,4
+2.8 Part B per variant,rs35139818,AFR,0.2107,4
+2.8 Part B per variant,rs7679673,EUR,0.3906,4
+2.8 Part B per variant,rs7679673,AFR,0.675,4
+2.8 Part B per variant,rs7383287,EUR,0.197,4
+2.8 Part B per variant,rs7383287,AFR,0.1809,4
+2.8 Part B per variant,rs13217620,EUR,0.0741,4
+2.8 Part B per variant,rs13217620,AFR,0.0,4
+2.8 Part B per variant,rs7725218,EUR,0.3468,4
+2.8 Part B per variant,rs7725218,AFR,0.4642,4
+2.8 Part B per variant,rs13199649,EUR,0.0808,4
+2.8 Part B per variant,rs13199649,AFR,0.0,4
+2.8 Part B per variant,rs185038874,EUR,0.0067,4
+2.8 Part B per variant,rs185038874,AFR,0.0,4
+2.8 Part B per variant,rs35037868,EUR,0.0791,4
+2.8 Part B per variant,rs35037868,AFR,0.0,4
+2.8 Part B per variant,rs34517439,EUR,0.0943,4
+2.8 Part B per variant,rs34517439,AFR,0.0,4
+2.8 Part B per variant,rs11844632,EUR,0.271,4
+2.8 Part B per variant,rs11844632,AFR,0.1909,4
+2.8 Part B per variant,rs28399462,EUR,0.0236,4
+2.8 Part B per variant,rs28399462,AFR,0.1799,4
+2.8 Part B per variant,rs9387478,EUR,0.5118,4
+2.8 Part B per variant,rs9387478,AFR,0.0755,4
+2.8 Part B per variant,rs4398410,EUR,0.3822,4
+2.8 Part B per variant,rs4398410,AFR,0.2644,4
+2.8 Part B per variant,rs1794484,EUR,0.0438,4
+2.8 Part B per variant,rs1794484,AFR,0.0805,4
+2.8 Part B per variant,rs11571818,EUR,0.0101,4
+2.8 Part B per variant,rs11571818,AFR,0.0,4
+2.8 Part B per variant,rs186507655,EUR,0.0067,4
+2.8 Part B per variant,rs186507655,AFR,0.001,4
+2.8 Part B per variant,rs67340775,EUR,0.0791,4
+2.8 Part B per variant,rs67340775,AFR,0.0457,4
+2.8 Part B per variant,rs7447927,EUR,0.6835,4
+2.8 Part B per variant,rs7447927,AFR,0.0527,4
+2.8 Part B per variant,rs77468143,EUR,0.734,4
+2.8 Part B per variant,rs77468143,AFR,0.9652,4
+2.8 Part B per variant,rs13191445,EUR,0.0758,4
+2.8 Part B per variant,rs13191445,AFR,0.0497,4
+2.8 Part B per variant,rs4619206,EUR,0.7003,4
+2.8 Part B per variant,rs4619206,AFR,0.825,4
+2.8 Part B per variant,rs34102154,EUR,0.1818,4
+2.8 Part B per variant,rs34102154,AFR,0.2525,4
+2.8 Part B per variant,rs481519,EUR,0.5337,4
+2.8 Part B per variant,rs481519,AFR,0.9871,4
+2.8 Part B per variant,rs9374663,EUR,0.5118,4
+2.8 Part B per variant,rs9374663,AFR,0.341,4
+2.8 Part B per variant,rs67381177,EUR,0.0808,4
+2.8 Part B per variant,rs67381177,AFR,0.0,4
+2.8 Part B per variant,rs34662244,EUR,0.0791,4
+2.8 Part B per variant,rs34662244,AFR,0.0,4
+2.8 Part B per variant,rs4808075,EUR,0.271,4
+2.8 Part B per variant,rs4808075,AFR,0.2197,4
+2.8 Part B per variant,rs11907546,EUR,0.3384,4
+2.8 Part B per variant,rs11907546,AFR,0.6829,4
+2.8 Part B per variant,rs140624366,EUR,0.0,4
+2.8 Part B per variant,rs140624366,AFR,0.0,4
+2.8 Part B per variant,rs55768116,EUR,0.5084,4
+2.8 Part B per variant,rs55768116,AFR,0.9185,4
+2.8 Part B per variant,rs41266839,EUR,0.0758,4
+2.8 Part B per variant,rs41266839,AFR,0.001,4
+2.8 Part B per variant,rs56084662,EUR,0.0084,4
+2.8 Part B per variant,rs56084662,AFR,0.0,4
+2.8 Part B per variant,rs1977357,EUR,0.9832,4
+2.8 Part B per variant,rs1977357,AFR,0.7425,4
+2.8 Part B per variant,rs35768595,EUR,0.0791,4
+2.8 Part B per variant,rs35768595,AFR,0.001,4
+2.8 Part B per variant,rs78860372,EUR,0.0539,4
+2.8 Part B per variant,rs78860372,AFR,0.002,4
+2.8 Part B per variant,rs7088860,EUR,0.0337,4
+2.8 Part B per variant,rs7088860,AFR,0.4761,4
+2.8 Part B per variant,rs147560086,EUR,0.1852,4
+2.8 Part B per variant,rs147560086,AFR,0.1769,4
+2.8 Part B per variant,rs114385935,EUR,0.0808,4
+2.8 Part B per variant,rs114385935,AFR,0.001,4
+2.8 Part B per variant,rs2856678,EUR,0.4158,4
+2.8 Part B per variant,rs2856678,AFR,0.3698,4
+2.8 Part B per variant,rs2395185,EUR,0.3519,4
+2.8 Part B per variant,rs2395185,AFR,0.1909,4
+2.8 Part B per variant,rs147144681,EUR,0.3519,4
+2.8 Part B per variant,rs147144681,AFR,0.1441,4
+2.8 Part B per variant,rs6881773,EUR,0.2003,4
+2.8 Part B per variant,rs6881773,AFR,0.3459,4
+2.8 Part B per variant,rs13212562,EUR,0.0875,4
+2.8 Part B per variant,rs13212562,AFR,0.2167,4
+2.8 Part B per variant,rs6920364,EUR,0.4966,4
+2.8 Part B per variant,rs6920364,AFR,0.9095,4
+2.8 Part B per variant,rs13218875,EUR,0.0808,4
+2.8 Part B per variant,rs13218875,AFR,0.001,4
+2.8 Part B per variant,rs80264589,EUR,0.0774,4
+2.8 Part B per variant,rs80264589,AFR,0.0706,4
+2.8 Part B per variant,rs1629083,EUR,0.4882,4
+2.8 Part B per variant,rs1629083,AFR,0.4861,4
+2.8 Part B per variant,rs7775397,EUR,0.0842,4
+2.8 Part B per variant,rs7775397,AFR,0.001,4
+2.8 Part B per variant,rs55676755,EUR,0.3519,4
+2.8 Part B per variant,rs55676755,AFR,0.1312,4
+2.8 Part B per variant,rs2300206,EUR,0.3232,4
+2.8 Part B per variant,rs2300206,AFR,0.1153,4
+2.8 Part B per variant,rs75932146,EUR,0.0,4
+2.8 Part B per variant,rs75932146,AFR,0.0,4
+2.8 Part B per variant,rs11780471,EUR,0.9158,4
+2.8 Part B per variant,rs11780471,AFR,1.0,4
+2.8 Part B per variant,rs28412066,EUR,0.0943,4
+2.8 Part B per variant,rs28412066,AFR,0.1571,4
+2.8 Part B per variant,rs66488313,EUR,0.0774,4
+2.8 Part B per variant,rs66488313,AFR,0.0,4
+2.8 Part B per variant,rs66759488,EUR,0.3788,4
+2.8 Part B per variant,rs66759488,AFR,0.3857,4
+2.8 Part B per variant,rs148883465,EUR,0.0067,4
+2.8 Part B per variant,rs148883465,AFR,0.007,4
+2.8 Part B per variant,rs17391694,EUR,0.1027,4
+2.8 Part B per variant,rs17391694,AFR,0.0,4
+2.8 Part B per variant,rs116668069,EUR,0.1364,4
+2.8 Part B per variant,rs116668069,AFR,0.1561,4
+2.8 Part B per variant,rs113931022,EUR,0.3519,4
+2.8 Part B per variant,rs113931022,AFR,0.1531,4
+2.8 Part B per variant,rs181801863,EUR,0.0,4
+2.8 Part B per variant,rs181801863,AFR,0.0119,4
+2.8 Part B per variant,rs138544659,EUR,0.3519,4
+2.8 Part B per variant,rs138544659,AFR,0.1531,4
+2.8 Part B per variant,rs1498606,EUR,0.8721,4
+2.8 Part B per variant,rs1498606,AFR,0.7803,4
+2.9 population structure,1000 Genomes,snps_after_qc,7838962.0,0
+2.9 population structure,1000 Genomes,snps_after_pruning,403146.0,0
+2.9 population structure,1000 Genomes,samples,800.0,0
+2.9 population structure,PC1,pct_of_top10_variance,82.0,1
+2.9 population structure,PC2,pct_of_top10_variance,4.7,1
+2.9 population structure,PC3,pct_of_top10_variance,2.8,1
+2.9 population structure,ADMIXTURE K=2,cv_error,0.46946,5
+2.9 population structure,ADMIXTURE K=3,cv_error,0.46801,5
+2.9 population structure,ADMIXTURE K=4,cv_error,0.46785,5
+2.9 population structure,ADMIXTURE K=5,cv_error,0.46814,5
+2.9 population structure,ADMIXTURE K=6,cv_error,0.46851,5
+2.9 population structure (K=4 means),GWD,C1,0.956,3
+2.9 population structure (K=4 means),GWD,C2,0.037,3
+2.9 population structure (K=4 means),GWD,C3,0.007,3
+2.9 population structure (K=4 means),GWD,C4,0.0,3
+2.9 population structure (K=4 means),MSL,C1,0.715,3
+2.9 population structure (K=4 means),MSL,C2,0.285,3
+2.9 population structure (K=4 means),MSL,C3,0.0,3
+2.9 population structure (K=4 means),MSL,C4,0.0,3
+2.9 population structure (K=4 means),ESN,C1,0.208,3
+2.9 population structure (K=4 means),ESN,C2,0.744,3
+2.9 population structure (K=4 means),ESN,C3,0.0,3
+2.9 population structure (K=4 means),ESN,C4,0.048,3
+2.9 population structure (K=4 means),YRI,C1,0.014,3
+2.9 population structure (K=4 means),YRI,C2,0.577,3
+2.9 population structure (K=4 means),YRI,C3,0.001,3
+2.9 population structure (K=4 means),YRI,C4,0.408,3
+2.9 population structure (K=4 means),LWK,C1,0.001,3
+2.9 population structure (K=4 means),LWK,C2,0.006,3
+2.9 population structure (K=4 means),LWK,C3,0.009,3
+2.9 population structure (K=4 means),LWK,C4,0.984,3
+2.9 population structure (K=4 means),CEU,C1,0.0,3
+2.9 population structure (K=4 means),CEU,C2,0.0,3
+2.9 population structure (K=4 means),CEU,C3,1.0,3
+2.9 population structure (K=4 means),CEU,C4,0.0,3
+2.9 population structure (K=4 means),GBR,C1,0.0,3
+2.9 population structure (K=4 means),GBR,C2,0.0,3
+2.9 population structure (K=4 means),GBR,C3,1.0,3
+2.9 population structure (K=4 means),GBR,C4,0.0,3
+2.9 population structure (K=4 means),TSI,C1,0.0,3
+2.9 population structure (K=4 means),TSI,C2,0.0,3
+2.9 population structure (K=4 means),TSI,C3,1.0,3
+2.9 population structure (K=4 means),TSI,C4,0.0,3
