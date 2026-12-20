@@ -60,3 +60,5 @@ FinnGen DF13 and GSCAN 2022 positions are both GRCh38.
 `figure_scripts/` contains the scripts for the Methods and appendix figures in `../fig/thesis/`
 (analysis pipeline, the 12 munging steps, munging summary, LDSC intercepts and mean χ², PCA variance).
 Run them from the repository root.
+
+`word_tables/` builds the thesis appendix (Figures A1–A8, Tables A1–A10) as a Word file; see `word_tables/README.md`.

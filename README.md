@@ -193,7 +193,7 @@ The whole analysis is being re-run from the raw data with an independent pipelin
 
 ## Acknowledgements
 
-We thank the participants and investigators of the FinnGen study (Kurki MI et al., *Nature* 613:508–518, 2023), the GSCAN consortium (Saunders GRB et al., *Nature* 612:720–724, 2022), the Pan-UK Biobank team (Karczewski KJ et al., *Nature Genetics* 57:2408–2417, 2025; results released under CC BY 4.0) and UK Biobank, the NHGRI-EBI GWAS Catalog and the 1000 Genomes Project. Methods: LD score regression (Bulik-Sullivan B et al., *Nature Genetics*, 2015), Genomic SEM (Grotzinger AD et al., *Nature Human Behaviour*, 2019), PLINK 2 and ADMIXTURE (Alexander DH et al., *Genome Research*, 2009). Computation was supported by a UNESCO VERLAB high-performance computing fellowship.
+We thank the participants and investigators of the FinnGen study (Kurki MI et al., *Nature* 613:508–518, 2023), the GSCAN consortium (Saunders GRB et al., *Nature* 612:720–724, 2022), the Pan-UK Biobank team (Karczewski KJ et al., *Nature Genetics* 57:2408–2417, 2025; results released under CC BY 4.0) and UK Biobank, the NHGRI-EBI GWAS Catalog (Sollis E et al., *Nucleic Acids Research* 51:D977–D985, 2023) and the 1000 Genomes Project (The 1000 Genomes Project Consortium, *Nature* 526:68–74, 2015; high-coverage data: Byrska-Bishop M et al., *Cell* 185:3426–3440, 2022). Methods: LD score regression (Bulik-Sullivan B et al., *Nature Genetics*, 2015), Genomic SEM (Grotzinger AD et al., *Nature Human Behaviour*, 2019), PLINK 2, ADMIXTURE (Alexander DH et al., *Genome Research*, 2009) and GWASLab (He Y et al., Jxiv preprint, 2023, doi:10.51094/jxiv.370). Computation was supported by a UNESCO VERLAB high-performance computing fellowship.
 
 ## License
 
