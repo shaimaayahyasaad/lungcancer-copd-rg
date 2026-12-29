@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="103.0mm" viewBox="0 0 518.74 292">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="5" markerHeight="5" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8A98A6"/></marker><linearGradient id="an" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2A9D8F"/><stop offset="1" stop-color="#1D6F66"/></linearGradient></defs>
+<rect width="518.74" height="292" fill="#FFFFFF"/>
+<text x="30.00" y="13.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#5C6B7A" text-anchor="start" >DATA</text>
+<text x="176.00" y="13.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#1F6FA8" text-anchor="start" >PROCESSING</text>
+<text x="424.00" y="13.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#2A9D8F" text-anchor="start" >ANALYSIS</text>
+<rect x="4" y="24" width="510.74" height="108" rx="5" fill="#E8F3F6"/>
+<text x="14.00" y="78.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#1D6F66" text-anchor="middle" transform="rotate(-90 14 78.0)" dominant-baseline="middle">Genetic overlap</text>
+<rect x="4" y="138" width="510.74" height="58" rx="5" fill="#E8F3F6"/>
+<text x="14.00" y="167.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#1D6F66" text-anchor="middle" transform="rotate(-90 14 167.0)" dominant-baseline="middle">Data availability</text>
+<rect x="4" y="202" width="510.74" height="74" rx="5" fill="#E8F3F6"/>
+<text x="14.00" y="239.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#1D6F66" text-anchor="middle" transform="rotate(-90 14 239.0)" dominant-baseline="middle">Population differences</text>
+<rect x="30.00" y="32.00" width="118.00" height="26.00" rx="4" fill="#FFFFFF" stroke="#9DB4C4" stroke-width="0.6"/>
+<path d="M35 42.3 L35 47.7 A3.5 1.8 0 0 0 42 47.7 L42 42.3" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<ellipse cx="38.5" cy="42.3" rx="3.5" ry="1.8" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<path d="M35 45.0 A3.5 1.8 0 0 0 42 45.0" fill="none" stroke="#1F6FA8" stroke-width="0.45"/>
+<text x="46.00" y="44.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#16324F" text-anchor="start" >FinnGen DF13</text>
+<text x="46.00" y="52.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="start" >4 GWAS · 3,508–25,466 cases</text>
+<rect x="30.00" y="65.00" width="118.00" height="26.00" rx="4" fill="#FFFFFF" stroke="#9DB4C4" stroke-width="0.6"/>
+<path d="M35 75.3 L35 80.7 A3.5 1.8 0 0 0 42 80.7 L42 75.3" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<ellipse cx="38.5" cy="75.3" rx="3.5" ry="1.8" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<path d="M35 78.0 A3.5 1.8 0 0 0 42 78.0" fill="none" stroke="#1F6FA8" stroke-width="0.45"/>
+<text x="46.00" y="77.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#16324F" text-anchor="start" >GSCAN 2022</text>
+<text x="46.00" y="85.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="start" >2 GWAS · N = 326,497–805,431</text>
+<rect x="30.00" y="98.00" width="118.00" height="26.00" rx="4" fill="#FFFFFF" stroke="#9DB4C4" stroke-width="0.6"/>
+<path d="M35 108.3 L35 113.7 A3.5 1.8 0 0 0 42 113.7 L42 108.3" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<ellipse cx="38.5" cy="108.3" rx="3.5" ry="1.8" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<path d="M35 111.0 A3.5 1.8 0 0 0 42 111.0" fill="none" stroke="#1F6FA8" stroke-width="0.45"/>
+<text x="46.00" y="110.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#16324F" text-anchor="start" >Pan-UK Biobank</text>
+<text x="46.00" y="118.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="start" >European LD scores</text>
+<rect x="176.00" y="49.00" width="108.00" height="26.00" rx="4" fill="#1F6FA8"/>
+<circle cx="184.00" cy="62.00" r="4.4" fill="#FFFFFF"/>
+<text x="184.00" y="64.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1F6FA8" text-anchor="middle" >1</text>
+<text x="192.00" y="61.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >Munging and QC</text>
+<text x="192.00" y="69.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >6.9–7.3 million SNPs/trait</text>
+<rect x="306.00" y="49.00" width="92.00" height="26.00" rx="4" fill="#1F6FA8"/>
+<circle cx="314.00" cy="62.00" r="4.4" fill="#FFFFFF"/>
+<text x="314.00" y="64.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1F6FA8" text-anchor="middle" >2</text>
+<text x="322.00" y="61.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >Harmonisation</text>
+<text x="322.00" y="69.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >1,066,399 SNPs</text>
+<rect x="424.00" y="32.00" width="90.70" height="26.00" rx="4" fill="url(#an)"/>
+<circle cx="432.00" cy="45.00" r="4.4" fill="#FFFFFF"/>
+<text x="432.00" y="47.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="middle" >3</text>
+<text x="440.00" y="44.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >SNP heritability</text>
+<text x="440.00" y="52.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >LD score regression</text>
+<rect x="424.00" y="65.00" width="90.70" height="26.00" rx="4" fill="url(#an)"/>
+<circle cx="432.00" cy="78.00" r="4.4" fill="#FFFFFF"/>
+<text x="432.00" y="80.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="middle" >4</text>
+<text x="440.00" y="77.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >Genetic correlation</text>
+<text x="440.00" y="85.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >Bivariate LDSC</text>
+<rect x="424.00" y="98.00" width="90.70" height="26.00" rx="4" fill="url(#an)"/>
+<circle cx="432.00" cy="111.00" r="4.4" fill="#FFFFFF"/>
+<text x="432.00" y="113.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="middle" >5</text>
+<text x="440.00" y="110.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >Beyond smoking</text>
+<text x="440.00" y="118.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >Genomic SEM</text>
+<path d="M 148.00 45.00 L 161.00 45.00 L 161.00 58.00 L 176.00 58.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 148.00 78.00 L 161.00 78.00 L 161.00 66.00 L 176.00 66.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 284.00 62.00 L 306.00 62.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 148.00 111.00 L 352.00 111.00 L 352.00 75.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 398.00 62.00 L 411.00 62.00" fill="none" stroke="#8A98A6" stroke-width="0.6"/>
+<path d="M 411.00 45.00 L 411.00 111.00" fill="none" stroke="#8A98A6" stroke-width="0.6"/>
+<path d="M 411.00 45.00 L 424.00 45.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 411.00 78.00 L 424.00 78.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 411.00 111.00 L 424.00 111.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<rect x="30.00" y="154.00" width="118.00" height="26.00" rx="4" fill="#FFFFFF" stroke="#9DB4C4" stroke-width="0.6"/>
+<path d="M35 164.3 L35 169.7 A3.5 1.8 0 0 0 42 169.7 L42 164.3" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<ellipse cx="38.5" cy="164.3" rx="3.5" ry="1.8" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<path d="M35 167.0 A3.5 1.8 0 0 0 42 167.0" fill="none" stroke="#1F6FA8" stroke-width="0.45"/>
+<text x="46.00" y="166.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#16324F" text-anchor="start" >Pan-UK Biobank</text>
+<text x="46.00" y="174.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="start" >Cases by ancestry</text>
+<rect x="424.00" y="154.00" width="90.70" height="26.00" rx="4" fill="url(#an)"/>
+<circle cx="432.00" cy="167.00" r="4.4" fill="#FFFFFF"/>
+<text x="432.00" y="169.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="middle" >6</text>
+<text x="440.00" y="166.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >African-ancestry data</text>
+<text x="440.00" y="174.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >0 AFR lung cancer cases</text>
+<path d="M 148.00 167.00 L 424.00 167.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<rect x="30.00" y="210.00" width="118.00" height="26.00" rx="4" fill="#FFFFFF" stroke="#9DB4C4" stroke-width="0.6"/>
+<path d="M35 220.3 L35 225.7 A3.5 1.8 0 0 0 42 225.7 L42 220.3" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<ellipse cx="38.5" cy="220.3" rx="3.5" ry="1.8" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<path d="M35 223.0 A3.5 1.8 0 0 0 42 223.0" fill="none" stroke="#1F6FA8" stroke-width="0.45"/>
+<text x="46.00" y="222.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#16324F" text-anchor="start" >GWAS Catalog</text>
+<text x="46.00" y="230.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="start" >630 lung carcinoma associations</text>
+<rect x="30.00" y="242.00" width="118.00" height="26.00" rx="4" fill="#FFFFFF" stroke="#9DB4C4" stroke-width="0.6"/>
+<path d="M35 252.3 L35 257.7 A3.5 1.8 0 0 0 42 257.7 L42 252.3" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<ellipse cx="38.5" cy="252.3" rx="3.5" ry="1.8" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.55"/>
+<path d="M35 255.0 A3.5 1.8 0 0 0 42 255.0" fill="none" stroke="#1F6FA8" stroke-width="0.45"/>
+<text x="46.00" y="254.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#16324F" text-anchor="start" >1000 Genomes</text>
+<text x="46.00" y="262.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="start" >503 African · 297 European</text>
+<rect x="176.00" y="210.00" width="108.00" height="26.00" rx="4" fill="#1F6FA8"/>
+<circle cx="184.00" cy="223.00" r="4.4" fill="#FFFFFF"/>
+<text x="184.00" y="225.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1F6FA8" text-anchor="middle" >7</text>
+<text x="192.00" y="222.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >Risk-variant selection</text>
+<text x="192.00" y="230.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >156 variants, 24 studies</text>
+<rect x="176.00" y="242.00" width="108.00" height="26.00" rx="4" fill="#1F6FA8"/>
+<circle cx="184.00" cy="255.00" r="4.4" fill="#FFFFFF"/>
+<text x="184.00" y="257.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1F6FA8" text-anchor="middle" >8</text>
+<text x="192.00" y="254.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >Genotype QC</text>
+<text x="192.00" y="262.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >403,146 LD-pruned SNPs</text>
+<rect x="424.00" y="210.00" width="90.70" height="26.00" rx="4" fill="url(#an)"/>
+<circle cx="432.00" cy="223.00" r="4.4" fill="#FFFFFF"/>
+<text x="432.00" y="225.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="middle" >9</text>
+<text x="440.00" y="222.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >Risk-allele frequency</text>
+<text x="440.00" y="230.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >137 variants, AFR vs EUR</text>
+<rect x="424.00" y="242.00" width="90.70" height="26.00" rx="4" fill="url(#an)"/>
+<circle cx="432.00" cy="255.00" r="4.4" fill="#FFFFFF"/>
+<text x="432.00" y="257.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="middle" >10</text>
+<text x="440.00" y="254.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.9" font-weight="bold" fill="#FFFFFF" text-anchor="start" >Population structure</text>
+<text x="440.00" y="262.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#E4F1F4" text-anchor="start" >PCA · ADMIXTURE</text>
+<path d="M 148.00 223.00 L 176.00 223.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 284.00 219.00 L 424.00 219.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 148.00 255.00 L 176.00 255.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 284.00 255.00 L 424.00 255.00" fill="none" stroke="#8A98A6" stroke-width="0.6" marker-end="url(#ah)"/>
+<path d="M 161.00 255.00 L 161.00 239.00 L 412.00 239.00 L 412.00 228.00 L 424.00 228.00" fill="none" stroke="#8A98A6" stroke-width="0.6" stroke-dasharray="2.2 1.6" marker-end="url(#ah)"/>
+<rect x="30" y="280" width="11" height="7" rx="1.5" fill="#FFFFFF" stroke="#9DB4C4" stroke-width="0.6"/>
+<text x="44.00" y="286.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#5C6B7A" text-anchor="start" >Data source</text>
+<rect x="90" y="280" width="11" height="7" rx="1.5" fill="#1F6FA8"/>
+<text x="104.00" y="286.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#5C6B7A" text-anchor="start" >Processing</text>
+<rect x="146" y="280" width="11" height="7" rx="1.5" fill="url(#an)"/>
+<text x="160.00" y="286.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#5C6B7A" text-anchor="start" >Analysis</text>
+<path d="M 196.00 283.50 L 212.00 283.50" fill="none" stroke="#8A98A6" stroke-width="0.6" stroke-dasharray="2.2 1.6" marker-end="url(#ah)"/>
+<text x="216.00" y="286.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#5C6B7A" text-anchor="start" >Genotypes at the 156 risk-variant positions</text>
+</svg>

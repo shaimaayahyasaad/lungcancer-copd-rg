@@ -106,7 +106,7 @@ AFR analysed = cases + controls.
 7,838,962 SNPs after QC; 403,146 after LD pruning.
 
 - **PCA:** PC1 (82.0% of the variance in the top 10 PCs) separates African from European samples; PC2 (4.7%) separates the East African Luhya (LWK) from the West African populations; PC3 (2.8%) separates the two Nigerian populations from Gambian and Kenyan samples. CEU, GBR and TSI overlap.
-- **ADMIXTURE:** cross-validation error 0.46946 (K=2), 0.46801 (K=3), **0.46785 (K=4, lowest of K=2–5)**, 0.46814 (K=5); K=6 in `results/popgen/admixture/cv_errors.txt`.
+- **ADMIXTURE:** cross-validation error 0.46946 (K=2), 0.46801 (K=3), **0.46785 (K=4, lowest of K=2–6)**, 0.46814 (K=5), 0.46851 (K=6) (`results/popgen/admixture/cv_errors.txt`).
 
 Mean ancestry proportions at K=4 (component order as output by ADMIXTURE):
 
@@ -133,10 +133,10 @@ The African samples resolve into at least three ancestry components while the Eu
 
 ## Reproduce
 
-Requires a Linux system with conda and internet access; the population-structure step needs about 3 GB more disk and several hours on 2 CPU cores. FinnGen summary statistics require completing FinnGen's free online access form.
+Requires a Linux system with conda and internet access; the population-structure step needs about 3 GB more disk and several hours on 2 CPU cores. FinnGen DF13 summary statistics are public and are downloaded directly by `scripts/01_download.sh`.
 
 ```bash
-git clone https://github.com/<your-username>/lungcancer-copd-rg.git
+git clone https://github.com/shaimaayahyasaad/lungcancer-copd-rg.git
 cd lungcancer-copd-rg
 git clone https://github.com/CBIIT/ldsc.git tools/ldsc
 conda create -y -n ldsc -c conda-forge --override-channels python=3.11 pip
@@ -182,9 +182,18 @@ python scripts/12_popgen_figures.py      # ldsc env
 
 Notes: this LDSC port needs numpy < 2 (pinned in `env/requirements.txt`). Genomic SEM reads the genome-wide Pan-UKB LD file as a single "chromosome 1" file (`chr = 1`); it sorts SNPs by the CHR and BP columns inside the file.
 
+## Reproducibility
+
+The whole analysis is being re-run from the raw data with an independent pipeline in [`reproducibility/`](reproducibility/) (December 2026). So far:
+
+- **Downloads:** FinnGen, GSCAN, Pan-UKB, GWAS Catalog (630 → 552 → 156 variants) and the 1000 Genomes panel match.
+- **Munging:** every filter count, SNPs written and mean χ² are identical for all six GWAS ([`results/rerun/munge_rerun_vs_thesis.tsv`](results/rerun/munge_rerun_vs_thesis.tsv)).
+- **GWAS signals (new):** Manhattan, QQ and 15q25 regional plots with GWASLab 4.2.3. The 15q25 locus (CHRNA5-A3-B4) is the top signal for lung cancer, NSCLC, COPD, smoking dependency and cigarettes per day, but not smoking initiation ([`results/rerun/gwaslab_summary.tsv`](results/rerun/gwaslab_summary.tsv), [`fig/thesis/`](fig/thesis/)).
+- **Remaining steps** (harmonisation, heritability, rg, Genomic SEM, population structure) are listed with their status in [`reproducibility/README.md`](reproducibility/README.md).
+
 ## Acknowledgements
 
-We thank the participants and investigators of the FinnGen study (Kurki MI et al., *Nature* 613:508–518, 2023), the GSCAN consortium (Saunders GRB et al., *Nature* 612:720–724, 2022), the Pan-UK Biobank team (Karczewski KJ et al., *Nature Genetics* 57:2408–2417, 2025; results released under CC BY 4.0) and UK Biobank, the NHGRI-EBI GWAS Catalog and the 1000 Genomes Project. Methods: LD score regression (Bulik-Sullivan B et al., *Nature Genetics*, 2015), Genomic SEM (Grotzinger AD et al., *Nature Human Behaviour*, 2019), PLINK 2 and ADMIXTURE (Alexander DH et al., *Genome Research*, 2009). Computation was supported by a UNESCO VERLAB high-performance computing fellowship.
+We thank the participants and investigators of the FinnGen study (Kurki MI et al., *Nature* 613:508–518, 2023), the GSCAN consortium (Saunders GRB et al., *Nature* 612:720–724, 2022), the Pan-UK Biobank team (Karczewski KJ et al., *Nature Genetics* 57:2408–2417, 2025; results released under CC BY 4.0) and UK Biobank, the NHGRI-EBI GWAS Catalog (Sollis E et al., *Nucleic Acids Research* 51:D977–D985, 2023) and the 1000 Genomes Project (The 1000 Genomes Project Consortium, *Nature* 526:68–74, 2015; high-coverage data: Byrska-Bishop M et al., *Cell* 185:3426–3440, 2022). Methods: LD score regression (Bulik-Sullivan B et al., *Nature Genetics*, 2015), Genomic SEM (Grotzinger AD et al., *Nature Human Behaviour*, 2019), PLINK 2, ADMIXTURE (Alexander DH et al., *Genome Research*, 2009) and GWASLab (He Y et al., Jxiv preprint, 2023, doi:10.51094/jxiv.370). Computation was supported by a UNESCO VERLAB high-performance computing fellowship.
 
 ## License
 

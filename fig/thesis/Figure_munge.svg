@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="174.3mm" viewBox="0 0 518.74 494">
+<defs><linearGradient id="band" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1F6FA8"/><stop offset="1" stop-color="#2A9D8F"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="4.6" markerHeight="4.6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5C6B7A"/></marker></defs>
+<rect width="518.74" height="494" fill="#FFFFFF"/>
+<text x="8.00" y="13.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#16324F" text-anchor="start">a</text>
+<text x="19.00" y="13.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#16324F" text-anchor="start">LDSC munge_sumstats.py: the 12 steps</text>
+<text x="19.00" y="23.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.2" font-weight="normal" fill="#5C6B7A" text-anchor="start">Example: FinnGen DF13 lung cancer (C3_BRONCHUS_LUNG_WIDE). Band height is proportional to the variants remaining.</text>
+<text x="8.00" y="40.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1F6FA8" text-anchor="start">FILTERING</text>
+<path d="M 33.00 60.00 L 67.00 60.00 C 86.00 60.00 86.00 62.18 105.00 62.18 L 139.00 62.18 C 158.00 62.18 158.00 62.18 177.00 62.18 L 211.00 62.18 C 230.00 62.18 230.00 89.35 249.00 89.35 L 283.00 89.35 C 302.00 89.35 302.00 89.35 321.00 89.35 L 355.00 89.35 C 374.00 89.35 374.00 94.09 393.00 94.09 L 427.00 94.09 C 446.00 94.09 446.00 94.10 465.00 94.10 L 499.00 94.10 L 499.00 129.90 L 465.00 129.90 C 446.00 129.90 446.00 129.91 427.00 129.91 L 393.00 129.91 C 374.00 129.91 374.00 134.65 355.00 134.65 L 321.00 134.65 C 302.00 134.65 302.00 134.65 283.00 134.65 L 249.00 134.65 C 230.00 134.65 230.00 161.82 211.00 161.82 L 177.00 161.82 C 158.00 161.82 158.00 161.82 139.00 161.82 L 105.00 161.82 C 86.00 161.82 86.00 164.00 67.00 164.00 L 33.00 164.00 Z" fill="url(#band)"/>
+<circle cx="50.00" cy="49" r="6" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.9"/>
+<text x="50.00" y="51.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1F6FA8" text-anchor="middle">1</text>
+<text x="50.00" y="114.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">21,325,087</text>
+<text x="50.00" y="177.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="middle">start</text>
+<text x="50.00" y="188.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.4" font-weight="bold" fill="#16324F" text-anchor="middle">Read</text>
+<text x="50.00" y="195.50" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">Chunks of</text>
+<text x="50.00" y="202.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">5 million rows</text>
+<circle cx="122.00" cy="49" r="6" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.9"/>
+<text x="122.00" y="51.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1F6FA8" text-anchor="middle">2</text>
+<text x="122.00" y="114.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">20,431,645</text>
+<path d="M 122.00 163.82 L 122.00 169.00" stroke="#2A9D8F" stroke-width="0.7" stroke-dasharray="1.6 1.3" marker-end="url(#ah)"/>
+<text x="122.00" y="177.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1D6F66" text-anchor="middle">−893,442</text>
+<text x="122.00" y="188.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.4" font-weight="bold" fill="#16324F" text-anchor="middle">Missing values</text>
+<text x="122.00" y="195.50" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">rsID, allele, p, beta</text>
+<text x="122.00" y="202.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">or frequency missing</text>
+<circle cx="194.00" cy="49" r="6" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.9"/>
+<text x="194.00" y="51.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1F6FA8" text-anchor="middle">3</text>
+<text x="194.00" y="114.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">20,431,645</text>
+<text x="194.00" y="177.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#9AA6B2" text-anchor="middle">−0</text>
+<text x="194.00" y="188.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.4" font-weight="bold" fill="#16324F" text-anchor="middle">INFO filter</text>
+<text x="194.00" y="195.50" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">INFO ≤ 0.9; no INFO</text>
+<text x="194.00" y="202.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">column in FinnGen</text>
+<circle cx="266.00" cy="49" r="6" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.9"/>
+<text x="266.00" y="51.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1F6FA8" text-anchor="middle">4</text>
+<text x="266.00" y="114.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">9,287,160</text>
+<path d="M 266.00 136.65 L 266.00 169.00" stroke="#2A9D8F" stroke-width="0.7" stroke-dasharray="1.6 1.3" marker-end="url(#ah)"/>
+<text x="266.00" y="177.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1D6F66" text-anchor="middle">−11,144,485</text>
+<text x="266.00" y="188.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.4" font-weight="bold" fill="#16324F" text-anchor="middle">MAF filter</text>
+<text x="266.00" y="195.50" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">MAF ≤ 1%; LD scores</text>
+<text x="266.00" y="202.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">need common variants</text>
+<circle cx="338.00" cy="49" r="6" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.9"/>
+<text x="338.00" y="51.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1F6FA8" text-anchor="middle">5</text>
+<text x="338.00" y="114.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">9,287,160</text>
+<text x="338.00" y="177.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#9AA6B2" text-anchor="middle">−0</text>
+<text x="338.00" y="188.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.4" font-weight="bold" fill="#16324F" text-anchor="middle">p-value check</text>
+<text x="338.00" y="195.50" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">p ≤ 0 or p &gt; 1</text>
+<circle cx="410.00" cy="49" r="6" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.9"/>
+<text x="410.00" y="51.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1F6FA8" text-anchor="middle">6</text>
+<text x="410.00" y="114.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7,344,944</text>
+<path d="M 410.00 131.91 L 410.00 169.00" stroke="#2A9D8F" stroke-width="0.7" stroke-dasharray="1.6 1.3" marker-end="url(#ah)"/>
+<text x="410.00" y="177.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1D6F66" text-anchor="middle">−1,942,216</text>
+<text x="410.00" y="188.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.4" font-weight="bold" fill="#16324F" text-anchor="middle">Allele filter</text>
+<text x="410.00" y="195.50" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">Indels and strand-</text>
+<text x="410.00" y="202.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">ambiguous A/T, C/G</text>
+<circle cx="482.00" cy="49" r="6" fill="#FFFFFF" stroke="#1F6FA8" stroke-width="0.9"/>
+<text x="482.00" y="51.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1F6FA8" text-anchor="middle">7</text>
+<text x="482.00" y="112.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7,340,037</text>
+<text x="482.00" y="119.50" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="normal" fill="#FFFFFF" text-anchor="middle">34.4% kept</text>
+<path d="M 482.00 131.90 L 482.00 169.00" stroke="#2A9D8F" stroke-width="0.7" stroke-dasharray="1.6 1.3" marker-end="url(#ah)"/>
+<text x="482.00" y="177.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#1D6F66" text-anchor="middle">−4,907</text>
+<text x="482.00" y="188.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.4" font-weight="bold" fill="#16324F" text-anchor="middle">Duplicates</text>
+<text x="482.00" y="195.50" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">First row per</text>
+<text x="482.00" y="202.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="middle">rsID kept</text>
+<line x1="8" x2="510.74" y1="214" y2="214" stroke="#D5DDE3" stroke-width="0.6"/>
+<text x="8.00" y="229.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.6" font-weight="bold" fill="#2A9D8F" text-anchor="start">CONVERSION AND OUTPUT</text>
+<text x="112.00" y="229.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="start">applied to the 7,340,037 SNPs that passed filtering</text>
+<polygon points="8.00,236.00 99.00,236.00 106.00,248.00 99.00,260.00 8.00,260.00" fill="#1F6FA8"/>
+<circle cx="19.00" cy="248.00" r="5" fill="#FFFFFF"/>
+<text x="19.00" y="250.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1F6FA8" text-anchor="middle">8</text>
+<text x="27.00" y="250.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#FFFFFF" text-anchor="start">Sample size</text>
+<text x="55.00" y="271.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="middle">N = cases + controls</text>
+<text x="55.00" y="278.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="middle">10,304 + 372,159 = 382,463</text>
+<polygon points="110.00,236.00 201.00,236.00 208.00,248.00 201.00,260.00 110.00,260.00 117.00,248.00" fill="#2380A6"/>
+<circle cx="127.00" cy="248.00" r="5" fill="#FFFFFF"/>
+<text x="127.00" y="250.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#2380A6" text-anchor="middle">9</text>
+<text x="135.00" y="250.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#FFFFFF" text-anchor="start">Sanity check</text>
+<text x="157.00" y="271.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="middle">median beta ≈ 0</text>
+<text x="157.00" y="278.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="middle">passes</text>
+<polygon points="212.00,236.00 303.00,236.00 310.00,248.00 303.00,260.00 212.00,260.00 219.00,248.00" fill="#2790A0"/>
+<circle cx="229.00" cy="248.00" r="5" fill="#FFFFFF"/>
+<text x="229.00" y="250.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#2790A0" text-anchor="middle">10</text>
+<text x="237.00" y="250.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#FFFFFF" text-anchor="start">Z-score</text>
+<text x="228.00" y="271.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="start">Z = sign(β) × |Φ<tspan dy="-2.2" font-size="4.2">−1</tspan><tspan dy="2.2">(p/2)|</tspan></text>
+<text x="259.00" y="278.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="middle">signed Z per SNP</text>
+<polygon points="314.00,236.00 405.00,236.00 412.00,248.00 405.00,260.00 314.00,260.00 321.00,248.00" fill="#2A9D8F"/>
+<circle cx="331.00" cy="248.00" r="5" fill="#FFFFFF"/>
+<text x="331.00" y="250.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#2A9D8F" text-anchor="middle">11</text>
+<text x="339.00" y="250.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#FFFFFF" text-anchor="start">Write</text>
+<text x="361.00" y="271.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="middle">SNP, A1, A2, Z, N</text>
+<text x="361.00" y="278.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="middle">7,340,037 SNPs</text>
+<polygon points="416.00,236.00 507.00,236.00 514.00,248.00 507.00,260.00 416.00,260.00 423.00,248.00" fill="#1D6F66"/>
+<circle cx="433.00" cy="248.00" r="5" fill="#FFFFFF"/>
+<text x="433.00" y="250.30" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="middle">12</text>
+<text x="441.00" y="250.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.8" font-weight="bold" fill="#FFFFFF" text-anchor="start">Summary</text>
+<text x="463.00" y="271.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#5C6B7A" text-anchor="middle">mean χ² = 1.162</text>
+<text x="463.00" y="278.40" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="middle">&gt; 1: association signal</text>
+<line x1="8" x2="510.74" y1="304" y2="304" stroke="#D5DDE3" stroke-width="0.6"/>
+<text x="8.00" y="318.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#16324F" text-anchor="start">b</text>
+<text x="19.00" y="318.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#16324F" text-anchor="start">Column mapping</text>
+<rect x="8" y="327.00" width="200" height="12" rx="2" fill="#1F6FA8"/>
+<text x="14.00" y="335.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#FFFFFF" text-anchor="start">LDSC field</text>
+<text x="84.00" y="335.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#FFFFFF" text-anchor="start">FinnGen DF13</text>
+<text x="140.00" y="335.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#FFFFFF" text-anchor="start">GSCAN 2022</text>
+<rect x="8" y="339.00" width="200" height="11" fill="#E8F3F6"/>
+<text x="14" y="346.60" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.1" font-weight="bold" fill="#16324F">SNP</text>
+<text x="84" y="346.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">rsids</text>
+<text x="140" y="346.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">RSID</text>
+<text x="14" y="357.60" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.1" font-weight="bold" fill="#16324F">A1 (effect allele)</text>
+<text x="84" y="357.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">alt</text>
+<text x="140" y="357.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">EFFECT_ALLELE</text>
+<rect x="8" y="361.00" width="200" height="11" fill="#E8F3F6"/>
+<text x="14" y="368.60" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.1" font-weight="bold" fill="#16324F">A2 (other allele)</text>
+<text x="84" y="368.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">ref</text>
+<text x="140" y="368.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">OTHER_ALLELE</text>
+<text x="14" y="379.60" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.1" font-weight="bold" fill="#16324F">Z (from p-value)</text>
+<text x="84" y="379.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">pval</text>
+<text x="140" y="379.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">P</text>
+<rect x="8" y="383.00" width="200" height="11" fill="#E8F3F6"/>
+<text x="14" y="390.60" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.1" font-weight="bold" fill="#16324F">Sign of Z</text>
+<text x="84" y="390.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">beta</text>
+<text x="140" y="390.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">BETA</text>
+<text x="14" y="401.60" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.1" font-weight="bold" fill="#16324F">MAF filter</text>
+<text x="84" y="401.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">af_alt</text>
+<text x="140" y="401.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">AF_1000G</text>
+<rect x="8" y="405.00" width="200" height="11" fill="#E8F3F6"/>
+<text x="14" y="412.60" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.1" font-weight="bold" fill="#16324F">N</text>
+<text x="84" y="412.60" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.1" font-weight="normal" fill="#1D6F66">cases + controls</text>
+<text x="140" y="412.60" font-family="Liberation Mono, Courier New, monospace" font-size="6.1" font-weight="normal" fill="#1D6F66">N</text>
+<text x="222.00" y="318.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#16324F" text-anchor="start">c</text>
+<text x="233.00" y="318.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#16324F" text-anchor="start">Result for the six GWAS</text>
+<text x="222.00" y="335.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#5C6B7A" text-anchor="start">GWAS</text>
+<text x="314.00" y="335.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#5C6B7A" text-anchor="start">read</text>
+<text x="378.00" y="335.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#5C6B7A" text-anchor="end">kept</text>
+<text x="424.00" y="335.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#5C6B7A" text-anchor="end">kept %</text>
+<text x="510.74" y="335.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#5C6B7A" text-anchor="end">mean χ²</text>
+<path d="M 314 341.50 C 346.00 341.50 346.00 347.07 378 347.07 L 378 352.93 C 346.00 352.93 346.00 358.50 314 358.50 Z" fill="url(#band)"/>
+<text x="222.00" y="350.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#16324F" text-anchor="start">Lung cancer</text>
+<text x="222.00" y="357.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="normal" fill="#5C6B7A" text-anchor="start">FinnGen</text>
+<text x="312.00" y="352.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.8" font-weight="normal" fill="#5C6B7A" text-anchor="end">21.3 M</text>
+<text x="380.00" y="352.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="start">7.34 M</text>
+<text x="424.00" y="352.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#16324F" text-anchor="end">34.4%</text>
+<rect x="452.74" y="347.50" width="4.05" height="5" rx="1.5" fill="#2A9D8F"/>
+<text x="510.74" y="352.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="end">1.162</text>
+<path d="M 314 361.50 C 346.00 361.50 346.00 367.07 378 367.07 L 378 372.93 C 346.00 372.93 346.00 378.50 314 378.50 Z" fill="url(#band)"/>
+<text x="222.00" y="370.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#16324F" text-anchor="start">NSCLC</text>
+<text x="222.00" y="377.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="normal" fill="#5C6B7A" text-anchor="start">FinnGen</text>
+<text x="312.00" y="372.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.8" font-weight="normal" fill="#5C6B7A" text-anchor="end">21.3 M</text>
+<text x="380.00" y="372.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="start">7.34 M</text>
+<text x="424.00" y="372.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#16324F" text-anchor="end">34.4%</text>
+<rect x="452.74" y="367.50" width="3.05" height="5" rx="1.5" fill="#2A9D8F"/>
+<text x="510.74" y="372.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="end">1.122</text>
+<path d="M 314 381.50 C 346.00 381.50 346.00 387.07 378 387.07 L 378 392.93 C 346.00 392.93 346.00 398.50 314 398.50 Z" fill="url(#band)"/>
+<text x="222.00" y="390.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#16324F" text-anchor="start">COPD</text>
+<text x="222.00" y="397.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="normal" fill="#5C6B7A" text-anchor="start">FinnGen</text>
+<text x="312.00" y="392.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.8" font-weight="normal" fill="#5C6B7A" text-anchor="end">21.3 M</text>
+<text x="380.00" y="392.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="start">7.34 M</text>
+<text x="424.00" y="392.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#16324F" text-anchor="end">34.4%</text>
+<rect x="452.74" y="387.50" width="10.40" height="5" rx="1.5" fill="#2A9D8F"/>
+<text x="510.74" y="392.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="end">1.416</text>
+<path d="M 314 401.50 C 346.00 401.50 346.00 407.07 378 407.07 L 378 412.93 C 346.00 412.93 346.00 418.50 314 418.50 Z" fill="url(#band)"/>
+<text x="222.00" y="410.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#16324F" text-anchor="start">Smoking dependency</text>
+<text x="222.00" y="417.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="normal" fill="#5C6B7A" text-anchor="start">FinnGen</text>
+<text x="312.00" y="412.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.8" font-weight="normal" fill="#5C6B7A" text-anchor="end">21.3 M</text>
+<text x="380.00" y="412.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="start">7.34 M</text>
+<text x="424.00" y="412.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#16324F" text-anchor="end">34.4%</text>
+<rect x="452.74" y="407.50" width="2.05" height="5" rx="1.5" fill="#2A9D8F"/>
+<text x="510.74" y="412.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="end">1.082</text>
+<path d="M 314 424.58 C 346.00 424.58 346.00 427.22 378 427.22 L 378 432.78 C 346.00 432.78 346.00 435.42 314 435.42 Z" fill="url(#band)"/>
+<text x="222.00" y="430.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#16324F" text-anchor="start">Smoking initiation</text>
+<text x="222.00" y="437.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="normal" fill="#5C6B7A" text-anchor="start">GSCAN</text>
+<text x="312.00" y="432.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.8" font-weight="normal" fill="#5C6B7A" text-anchor="end">13.6 M</text>
+<text x="380.00" y="432.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="start">6.96 M</text>
+<text x="424.00" y="432.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#16324F" text-anchor="end">51.2%</text>
+<rect x="452.74" y="427.50" width="29.05" height="5" rx="1.5" fill="#2A9D8F"/>
+<text x="510.74" y="432.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="end">2.162</text>
+<path d="M 314 444.51 C 346.00 444.51 346.00 447.24 378 447.24 L 378 452.76 C 346.00 452.76 346.00 455.49 314 455.49 Z" fill="url(#band)"/>
+<text x="222.00" y="450.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.3" font-weight="bold" fill="#16324F" text-anchor="start">Cigarettes per day</text>
+<text x="222.00" y="457.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="normal" fill="#5C6B7A" text-anchor="start">GSCAN</text>
+<text x="312.00" y="452.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.8" font-weight="normal" fill="#5C6B7A" text-anchor="end">13.8 M</text>
+<text x="380.00" y="452.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#1D6F66" text-anchor="start">6.93 M</text>
+<text x="424.00" y="452.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="normal" fill="#16324F" text-anchor="end">50.4%</text>
+<rect x="452.74" y="447.50" width="11.98" height="5" rx="1.5" fill="#2A9D8F"/>
+<text x="510.74" y="452.20" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="6.0" font-weight="bold" fill="#16324F" text-anchor="end">1.479</text>
+<text x="222.00" y="472.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="normal" fill="#5C6B7A" text-anchor="start">Band height proportional to variants. Mean χ² &gt; 1 indicates association signal (bar shows χ² − 1).</text>
+<text x="8.00" y="488.00" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="5.7" font-weight="normal" fill="#5C6B7A" text-anchor="start">MAF, minor allele frequency; INFO, imputation quality; NSCLC, non-small cell lung cancer. Panel a: 21,325,087 − 893,442 − 11,144,485 − 1,942,216 − 4,907 = 7,340,037.</text>
+</svg>
